@@ -23,6 +23,19 @@ public sealed class FanFilmSettings
     public bool EnableLocalLibraryProvider { get; set; } = true;
     public bool EnableCustomFeedProvider { get; set; } = true;
 
+    // Ported legacy FanFilm scrapers (resources/lib/sources/pl + /en).
+    // Master switch for the whole scraper layer; individual providers stay
+    // individually addressable through ProviderRegistry / GET /FanFilm/Providers.
+    public bool EnableLegacyScrapers { get; set; } = true;
+
+    // Explicit per-scraper overrides keyed by provider id (e.g. "pl-animezone").
+    // A present key wins over EnableLegacyScrapers, so users can enable a single
+    // scraper while the rest of the layer is off, or disable one noisy scraper.
+    public Dictionary<string, bool> LegacyScraperOverrides { get; set; } = new(StringComparer.OrdinalIgnoreCase);
+
+    // Resolver layer (urlresolver9 port): legal/official resolvers only.
+    public bool EnableResolverEngine { get; set; } = true;
+
     // Demo catalog strictly separated and OFF by default in production!
     public bool EnableDemoCatalog { get; set; } = false;
     public bool EnableOpenMediaProvider { get => EnableDemoCatalog; set => EnableDemoCatalog = value; }
@@ -99,6 +112,9 @@ public sealed class FanFilmSettings
         EnableInternetArchiveProvider,
         EnableLocalLibraryProvider,
         EnableCustomFeedProvider,
+        EnableLegacyScrapers,
+        LegacyScraperOverridesCount = LegacyScraperOverrides.Count,
+        EnableResolverEngine,
         EnableDemoCatalog,
         LocalLibraryPathsCount = LocalLibraryPaths.Count,
         CustomFeedUrlsCount = CustomFeedUrls.Count,
