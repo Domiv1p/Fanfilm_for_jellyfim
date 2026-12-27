@@ -1,0 +1,4 @@
+v1.0.0.0-baseline feat: initial complete release of FanFilm for Jellyfin 1.0.0.0 (Jellyfin 12.4 / net10.0)
+v2.0.0.0-baseline feat(v2.0): Internet Archive provider, SSRF hardening, per-user state, TVMaze seasons/schedule, Range stream relay, TV-friendly Explorer UI
+v3.0.0.0-baseline feat(v3.0): complete 428->420 canonical FanFilm inventory, AniList/TheXEM/Subtitles/Trailer clients, embedded coverage API
+v3.1.0.0-baseline feat(v3.1): second-pass audit of all 321 BLOCKED_LEGAL entries, OfficialOEmbedResolver (Vimeo/Dailymotion/YouTube), 49/49 tests

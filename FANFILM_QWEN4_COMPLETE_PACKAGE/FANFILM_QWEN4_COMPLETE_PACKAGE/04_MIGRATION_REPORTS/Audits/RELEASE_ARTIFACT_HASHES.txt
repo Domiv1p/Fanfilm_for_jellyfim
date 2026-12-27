@@ -1,0 +1,3 @@
+455879e099d0905b4090d394426b3f9f4eaaeb4c87418a6016b8374747a078d0  builds/FanFilm.Jellyfin.Plugin-1.0.0.0.zip
+a551855b8affa1aba33e90522f6a62154f78e98dd0fe28d34bf7547de1b935b3  builds/FanFilm-for-Jellyfin-Release-1.0.0.0.zip
+d38d04569893f61fbd4aa48b5f0cb69d31cc5b382050038f725876fd0c88ee84  builds/manifest.json

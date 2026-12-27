@@ -1,0 +1,310 @@
+commit db6326da0c49a8aab3612649bd2687f64fda0ace
+Author: FanFilm Autonomous Builder <builder@fanfilm-jellyfin.local>
+Date:   Sun Dec 27 11:56:23 2026 +0000
+
+    feat(v4.0): ReleaseInfoParser, MediaHostClassifier, ConnectionTestService, 10-status canonical inventory, authenticated Jellyfin 12.4 E2E
+
+ CHANGELOG.md                                       |  25 +-
+ PROJECT_STATE.md                                   |  32 +-
+ .../FanFilm-for-Jellyfin-Release-3.1.0.0.zip       | Bin 0 -> 494989 bytes
+ .../FanFilm.Jellyfin.Plugin-3.1.0.0.zip            | Bin 0 -> 258832 bytes
+ backups/v3.1.0.0-baseline/SHA256SUMS-3.1.0.0.txt   |   3 +
+ backups/v3.1.0.0-baseline/manifest.json            |  20 +
+ builds/SHA256SUMS-4.0.0.0.txt                      |   3 +
+ builds/manifest.json                               |   8 +-
+ builds/plugin-stage/FanFilm.Catalog.dll            | Bin 15360 -> 15360 bytes
+ builds/plugin-stage/FanFilm.Catalog.pdb            | Bin 12416 -> 12416 bytes
+ builds/plugin-stage/FanFilm.Configuration.dll      | Bin 22016 -> 22016 bytes
+ builds/plugin-stage/FanFilm.Configuration.pdb      | Bin 13764 -> 13768 bytes
+ builds/plugin-stage/FanFilm.Core.dll               | Bin 66048 -> 102912 bytes
+ builds/plugin-stage/FanFilm.Core.pdb               | Bin 34824 -> 61820 bytes
+ .../plugin-stage/FanFilm.Jellyfin.Plugin.deps.json |   4 +-
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.dll    | Bin 97280 -> 98816 bytes
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.pdb    | Bin 31868 -> 32000 bytes
+ builds/plugin-stage/FanFilm.Metadata.dll           | Bin 71168 -> 84480 bytes
+ builds/plugin-stage/FanFilm.Metadata.pdb           | Bin 25788 -> 27968 bytes
+ builds/plugin-stage/FanFilm.Playback.dll           | Bin 15872 -> 15872 bytes
+ builds/plugin-stage/FanFilm.Playback.pdb           | Bin 13720 -> 13724 bytes
+ builds/plugin-stage/FanFilm.Providers.dll          | Bin 325632 -> 327168 bytes
+ builds/plugin-stage/FanFilm.Providers.pdb          | Bin 21156 -> 21152 bytes
+ builds/plugin-stage/FanFilm.Search.dll             | Bin 10240 -> 10240 bytes
+ builds/plugin-stage/FanFilm.Search.pdb             | Bin 12512 -> 12516 bytes
+ builds/plugin-stage/meta.json                      |   4 +-
+ docs/FANFILM_V4_ARCHITECTURE.md                    |  19 +
+ docs/FANFILM_V4_KNOWN_LIMITATIONS.md               |   7 +
+ docs/FANFILM_V4_TEST_REPORT.md                     |  42 +
+ docs/PROVIDER_COMPLETE_MIGRATION_MATRIX.md         | 884 ++++++++++-----------
+ docs/PROVIDER_MIGRATION_COVERAGE.json              |  16 +-
+ src/FanFilm.Core/Services/MediaHostClassifier.cs   |  68 ++
+ src/FanFilm.Core/Services/ReleaseInfoParser.cs     | 159 ++++
+ .../Api/FanFilmApiController.cs                    |  13 +-
+ .../FanFilm.Jellyfin.Plugin.csproj                 |   2 +-
+ .../PluginServiceRegistrator.cs                    |   1 +
+ src/FanFilm.Metadata/ConnectionTestService.cs      | 159 ++++
+ src/FanFilm.Providers/CanonicalInventoryData.json  | 394 ++++-----
+ .../LocalLibrarySourceProvider.cs                  |  12 +-
+ tests/Unit/FullEcosystemTests.cs                   |   4 +-
+ tests/Unit/OfficialOEmbedResolverTests.cs          |  10 +-
+ tests/Unit/V4EcosystemTests.cs                     |  95 +++
+ 42 files changed, 1284 insertions(+), 700 deletions(-)
+
+commit 828c8dd595c7b058b1d97806f6c4ae88b3667533
+Author: FanFilm Autonomous Builder <builder@fanfilm-jellyfin.local>
+Date:   Sun Dec 27 11:48:25 2026 +0000
+
+    feat(v3.1): second-pass audit of all 321 BLOCKED_LEGAL entries, OfficialOEmbedResolver (Vimeo/Dailymotion/YouTube), 49/49 tests
+
+ CHANGELOG.md                                       |   29 +-
+ PROJECT_STATE.md                                   |   32 +-
+ .../FanFilm-for-Jellyfin-Release-3.0.0.0.zip       |  Bin 0 -> 464348 bytes
+ .../FanFilm.Jellyfin.Plugin-3.0.0.0.zip            |  Bin 0 -> 255046 bytes
+ backups/v3.0.0.0-baseline/SHA256SUMS-3.0.0.0.txt   |    3 +
+ backups/v3.0.0.0-baseline/manifest.json            |   20 +
+ builds/SHA256SUMS-3.1.0.0.txt                      |    3 +
+ builds/manifest.json                               |    8 +-
+ builds/plugin-stage/FanFilm.Catalog.dll            |  Bin 15360 -> 15360 bytes
+ builds/plugin-stage/FanFilm.Catalog.pdb            |  Bin 12416 -> 12416 bytes
+ builds/plugin-stage/FanFilm.Configuration.dll      |  Bin 22016 -> 22016 bytes
+ builds/plugin-stage/FanFilm.Configuration.pdb      |  Bin 13768 -> 13764 bytes
+ builds/plugin-stage/FanFilm.Core.dll               |  Bin 66048 -> 66048 bytes
+ builds/plugin-stage/FanFilm.Core.pdb               |  Bin 34828 -> 34824 bytes
+ .../plugin-stage/FanFilm.Jellyfin.Plugin.deps.json |    4 +-
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.dll    |  Bin 96256 -> 97280 bytes
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.pdb    |  Bin 31732 -> 31868 bytes
+ builds/plugin-stage/FanFilm.Metadata.dll           |  Bin 65536 -> 71168 bytes
+ builds/plugin-stage/FanFilm.Metadata.pdb           |  Bin 24772 -> 25788 bytes
+ builds/plugin-stage/FanFilm.Playback.dll           |  Bin 15872 -> 15872 bytes
+ builds/plugin-stage/FanFilm.Playback.pdb           |  Bin 13724 -> 13720 bytes
+ builds/plugin-stage/FanFilm.Providers.dll          |  Bin 324608 -> 325632 bytes
+ builds/plugin-stage/FanFilm.Providers.pdb          |  Bin 21160 -> 21156 bytes
+ builds/plugin-stage/FanFilm.Search.dll             |  Bin 10240 -> 10240 bytes
+ builds/plugin-stage/FanFilm.Search.pdb             |  Bin 12516 -> 12512 bytes
+ builds/plugin-stage/meta.json                      |    4 +-
+ docs/BLOCKED_321_SECOND_PASS_AUDIT.json            | 6324 ++++++++++++++++++++
+ docs/BLOCKED_321_SECOND_PASS_AUDIT.md              |  360 ++
+ docs/PROVIDER_MIGRATION_COVERAGE.json              |   17 +-
+ scripts/second_pass_audit_321.py                   |  232 +
+ .../Api/FanFilmApiController.cs                    |   12 +-
+ .../FanFilm.Jellyfin.Plugin.csproj                 |    2 +-
+ .../PluginServiceRegistrator.cs                    |    1 +
+ src/FanFilm.Metadata/OfficialOEmbedResolver.cs     |   99 +
+ src/FanFilm.Providers/CanonicalInventoryData.json  |  692 +--
+ tests/Unit/OfficialOEmbedResolverTests.cs          |   97 +
+ 36 files changed, 7543 insertions(+), 396 deletions(-)
+
+commit 84e06d6685d0ab2e8ecde100a167fa830232d816
+Author: FanFilm Autonomous Builder <builder@fanfilm-jellyfin.local>
+Date:   Sun Dec 27 11:40:56 2026 +0000
+
+    feat(v3.0): complete 428->420 canonical FanFilm inventory, AniList/TheXEM/Subtitles/Trailer clients, embedded coverage API
+
+ CHANGELOG.md                                       |   33 +-
+ PROJECT_STATE.md                                   |   36 +-
+ .../FanFilm-for-Jellyfin-Release-2.0.0.0.zip       |  Bin 0 -> 400301 bytes
+ .../FanFilm.Jellyfin.Plugin-2.0.0.0.zip            |  Bin 0 -> 229971 bytes
+ backups/v2.0.0.0-baseline/SHA256SUMS-2.0.0.0.txt   |    3 +
+ backups/v2.0.0.0-baseline/manifest.json            |   20 +
+ builds/SHA256SUMS-3.0.0.0.txt                      |    3 +
+ builds/manifest.json                               |    8 +-
+ builds/plugin-stage/FanFilm.Catalog.dll            |  Bin 15360 -> 15360 bytes
+ builds/plugin-stage/FanFilm.Catalog.pdb            |  Bin 12412 -> 12416 bytes
+ builds/plugin-stage/FanFilm.Configuration.dll      |  Bin 22016 -> 22016 bytes
+ builds/plugin-stage/FanFilm.Configuration.pdb      |  Bin 13764 -> 13768 bytes
+ builds/plugin-stage/FanFilm.Core.dll               |  Bin 66048 -> 66048 bytes
+ builds/plugin-stage/FanFilm.Core.pdb               |  Bin 34824 -> 34828 bytes
+ .../plugin-stage/FanFilm.Jellyfin.Plugin.deps.json |    4 +-
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.dll    |  Bin 93184 -> 96256 bytes
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.pdb    |  Bin 31340 -> 31732 bytes
+ builds/plugin-stage/FanFilm.Metadata.dll           |  Bin 48640 -> 65536 bytes
+ builds/plugin-stage/FanFilm.Metadata.pdb           |  Bin 21784 -> 24772 bytes
+ builds/plugin-stage/FanFilm.Playback.dll           |  Bin 15872 -> 15872 bytes
+ builds/plugin-stage/FanFilm.Playback.pdb           |  Bin 13720 -> 13724 bytes
+ builds/plugin-stage/FanFilm.Providers.dll          |  Bin 65024 -> 324608 bytes
+ builds/plugin-stage/FanFilm.Providers.pdb          |  Bin 19436 -> 21160 bytes
+ builds/plugin-stage/FanFilm.Search.dll             |  Bin 10240 -> 10240 bytes
+ builds/plugin-stage/FanFilm.Search.pdb             |  Bin 12512 -> 12516 bytes
+ builds/plugin-stage/meta.json                      |    4 +-
+ docs/PROVIDER_COMPLETE_MIGRATION_MATRIX.md         |  458 ++
+ docs/PROVIDER_MIGRATION_COVERAGE.json              |   45 +
+ scripts/build_canonical_inventory.py               |  285 +
+ .../Api/FanFilmApiController.cs                    |   42 +-
+ .../FanFilm.Jellyfin.Plugin.csproj                 |    2 +-
+ .../PluginServiceRegistrator.cs                    |    3 +
+ src/FanFilm.Metadata/AniListClient.cs              |  155 +
+ src/FanFilm.Metadata/SubtitlesService.cs           |   81 +
+ src/FanFilm.Metadata/TheXemClient.cs               |   58 +
+ src/FanFilm.Metadata/TrailerService.cs             |   43 +
+ src/FanFilm.Providers/CanonicalInventoryData.json  | 8268 ++++++++++++++++++++
+ src/FanFilm.Providers/CanonicalInventoryLoader.cs  |   85 +
+ src/FanFilm.Providers/FanFilm.Providers.csproj     |   16 +-
+ tests/Unit/FullEcosystemTests.cs                   |  208 +
+ 40 files changed, 9807 insertions(+), 53 deletions(-)
+
+commit e9629d37aba71c88d5bbf586569822814693990d
+Author: FanFilm Autonomous Builder <builder@fanfilm-jellyfin.local>
+Date:   Sun Dec 27 11:34:49 2026 +0000
+
+    feat(v2.0): Internet Archive provider, SSRF hardening, per-user state, TVMaze seasons/schedule, Range stream relay, TV-friendly Explorer UI
+
+ CHANGELOG.md                                       |  31 +-
+ NEXT_ACTIONS.md                                    |  12 +-
+ PROJECT_STATE.md                                   |  34 +--
+ .../FanFilm-for-Jellyfin-Release-1.0.0.0.zip       | Bin 0 -> 339445 bytes
+ .../FanFilm.Jellyfin.Plugin-1.0.0.0.zip            | Bin 0 -> 198474 bytes
+ backups/v1.0.0.0-baseline/manifest.json            |  20 ++
+ builds/SHA256SUMS-2.0.0.0.txt                      |   3 +
+ builds/manifest.json                               |   8 +-
+ builds/plugin-stage/FanFilm.Catalog.dll            | Bin 14336 -> 15360 bytes
+ builds/plugin-stage/FanFilm.Catalog.pdb            | Bin 12404 -> 12412 bytes
+ builds/plugin-stage/FanFilm.Configuration.dll      | Bin 19456 -> 22016 bytes
+ builds/plugin-stage/FanFilm.Configuration.pdb      | Bin 13428 -> 13764 bytes
+ builds/plugin-stage/FanFilm.Core.dll               | Bin 52736 -> 66048 bytes
+ builds/plugin-stage/FanFilm.Core.pdb               | Bin 32128 -> 34824 bytes
+ .../plugin-stage/FanFilm.Jellyfin.Plugin.deps.json |   4 +-
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.dll    | Bin 66048 -> 93184 bytes
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.pdb    | Bin 29732 -> 31340 bytes
+ builds/plugin-stage/FanFilm.Metadata.dll           | Bin 41984 -> 48640 bytes
+ builds/plugin-stage/FanFilm.Metadata.pdb           | Bin 20492 -> 21784 bytes
+ builds/plugin-stage/FanFilm.Playback.dll           | Bin 13824 -> 15872 bytes
+ builds/plugin-stage/FanFilm.Playback.pdb           | Bin 13268 -> 13720 bytes
+ builds/plugin-stage/FanFilm.Providers.dll          | Bin 47616 -> 65024 bytes
+ builds/plugin-stage/FanFilm.Providers.pdb          | Bin 16540 -> 19436 bytes
+ builds/plugin-stage/FanFilm.Search.dll             | Bin 9216 -> 10240 bytes
+ builds/plugin-stage/FanFilm.Search.pdb             | Bin 12416 -> 12512 bytes
+ builds/plugin-stage/meta.json                      |  12 +-
+ docs/ANDROID_TV_COMPATIBILITY.md                   |  22 ++
+ docs/BASELINE_AUDIT.md                             |  27 ++
+ docs/FEATURE_PARITY_MATRIX.md                      |  35 +++
+ docs/INSTALLATION_DOCKER.md                        |  24 ++
+ docs/INSTALLATION_LINUX.md                         |  35 +++
+ docs/INSTALLATION_WINDOWS.md                       |  28 ++
+ docs/KNOWN_LIMITATIONS.md                          |   7 +
+ docs/PROVIDER_COMPATIBILITY_MATRIX.md              |  20 ++
+ docs/RELEASE_ARTIFACT_HASHES.txt                   |   3 +
+ docs/TEST_RESULTS.md                               |  78 ++---
+ src/FanFilm.Catalog/CatalogService.cs              | 101 +++---
+ src/FanFilm.Configuration/FanFilmSettings.cs       |  34 ++-
+ src/FanFilm.Core/Models/MediaModels.cs             |   4 +
+ src/FanFilm.Core/Models/ProviderModels.cs          |  17 +-
+ src/FanFilm.Core/Services/HttpRetryHelper.cs       |  87 +++++-
+ src/FanFilm.Core/Services/UrlSecurityValidator.cs  | 161 ++++++++++
+ src/FanFilm.Core/Services/UserStateService.cs      |  47 +++
+ .../Api/FanFilmApiController.cs                    | 170 +++++++++--
+ .../Configuration/PluginConfiguration.cs           |  17 +-
+ .../Configuration/configPage.html                  | 257 +++++++---------
+ .../Configuration/explorerPage.html                | 333 ++++++++++++++++----
+ .../FanFilm.Jellyfin.Plugin.csproj                 |   2 +-
+ .../PluginServiceRegistrator.cs                    |  49 +--
+ src/FanFilm.Metadata/MetadataService.cs            |  39 ++-
+ src/FanFilm.Metadata/TvMazeClient.cs               | 149 ++++++++-
+ src/FanFilm.Playback/LibraryExportService.cs       | 106 ++++++-
+ src/FanFilm.Providers/CustomFeedSourceProvider.cs  | 104 +++++--
+ src/FanFilm.Providers/ISourceProvider.cs           |  13 +-
+ src/FanFilm.Providers/InternetArchiveProvider.cs   | 340 +++++++++++++++++++++
+ .../LocalLibrarySourceProvider.cs                  |  62 +++-
+ src/FanFilm.Providers/OpenMediaCatalogProvider.cs  |  72 +++--
+ src/FanFilm.Search/SearchService.cs                |  69 +++--
+ tests/Integration/PipelineIntegrationTests.cs      |  58 +++-
+ tests/Unit/SecurityAndV2Tests.cs                   | 231 ++++++++++++++
+ 60 files changed, 2411 insertions(+), 514 deletions(-)
+
+commit ea7d20f6d083a55dfc6808ace12597baecd96ba2
+Author: FanFilm Autonomous Builder <builder@fanfilm-jellyfin.local>
+Date:   Sun Dec 27 11:12:56 2026 +0000
+
+    feat: initial complete release of FanFilm for Jellyfin 1.0.0.0 (Jellyfin 12.4 / net10.0)
+
+ .gitignore                                         |  21 ++
+ CHANGELOG.md                                       |  15 +
+ FanFilm.sln                                        | 182 ++++++++++
+ NEXT_ACTIONS.md                                    |   8 +
+ PROJECT_STATE.md                                   |  24 ++
+ README.md                                          |  67 ++++
+ builds/manifest.json                               |  20 ++
+ builds/plugin-stage/FanFilm.Catalog.dll            | Bin 0 -> 14336 bytes
+ builds/plugin-stage/FanFilm.Catalog.pdb            | Bin 0 -> 12404 bytes
+ builds/plugin-stage/FanFilm.Configuration.dll      | Bin 0 -> 19456 bytes
+ builds/plugin-stage/FanFilm.Configuration.pdb      | Bin 0 -> 13428 bytes
+ builds/plugin-stage/FanFilm.Core.dll               | Bin 0 -> 52736 bytes
+ builds/plugin-stage/FanFilm.Core.pdb               | Bin 0 -> 32128 bytes
+ .../plugin-stage/FanFilm.Jellyfin.Plugin.deps.json | 150 ++++++++
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.dll    | Bin 0 -> 66048 bytes
+ builds/plugin-stage/FanFilm.Jellyfin.Plugin.pdb    | Bin 0 -> 29732 bytes
+ .../FanFilm.Jellyfin.Plugin.runtimeconfig.json     |  21 ++
+ builds/plugin-stage/FanFilm.Metadata.dll           | Bin 0 -> 41984 bytes
+ builds/plugin-stage/FanFilm.Metadata.pdb           | Bin 0 -> 20492 bytes
+ builds/plugin-stage/FanFilm.Playback.dll           | Bin 0 -> 13824 bytes
+ builds/plugin-stage/FanFilm.Playback.pdb           | Bin 0 -> 13268 bytes
+ builds/plugin-stage/FanFilm.Providers.dll          | Bin 0 -> 47616 bytes
+ builds/plugin-stage/FanFilm.Providers.pdb          | Bin 0 -> 16540 bytes
+ builds/plugin-stage/FanFilm.Search.dll             | Bin 0 -> 9216 bytes
+ builds/plugin-stage/FanFilm.Search.pdb             | Bin 0 -> 12416 bytes
+ builds/plugin-stage/meta.json                      |  13 +
+ docs/DEPENDENCY_INVENTORY.md                       |  24 ++
+ docs/ENVIRONMENT_AUDIT.md                          |  40 +++
+ docs/FANFILM_COMPLETE_FEATURE_INVENTORY.md         |  59 ++++
+ docs/FEATURE_MIGRATION_PLAN.md                     |  20 ++
+ docs/FINAL_ARCHITECTURE.md                         |  55 +++
+ docs/FRONTEND_INTEGRATION.md                       |   6 +
+ docs/JELLYFIN_API_COMPATIBILITY.md                 |  19 +
+ docs/LICENSES.md                                   |  17 +
+ docs/MIGRATION_COMPATIBILITY_MATRIX.md             |  16 +
+ docs/ORIGINAL_SOURCE_ARCHITECTURE.md               |  39 ++
+ docs/ORIGINAL_SOURCE_PROVENANCE.md                 |  33 ++
+ docs/PLAYBACK_ARCHITECTURE.md                      |  17 +
+ docs/REQUIRED_USER_INPUTS.md                       |  20 ++
+ docs/SECURITY.md                                   |  12 +
+ docs/TECHNICAL_DECISIONS.md                        |  21 ++
+ docs/TEST_RESULTS.md                               |  42 +++
+ docs/TEST_STRATEGY.md                              |  11 +
+ docs/THIRD_PARTY_SERVICES.md                       |   9 +
+ original-fanfilm/filmkodi                          |   1 +
+ scripts/build.sh                                   |  10 +
+ scripts/install-linux.sh                           |  18 +
+ scripts/install-windows.ps1                        |  18 +
+ scripts/package.sh                                 |  83 +++++
+ scripts/test.sh                                    |   9 +
+ src/FanFilm.Catalog/CatalogService.cs              |  96 +++++
+ src/FanFilm.Catalog/FanFilm.Catalog.csproj         |  15 +
+ .../FanFilm.Configuration.csproj                   |  13 +
+ src/FanFilm.Configuration/FanFilmSettings.cs       | 117 ++++++
+ src/FanFilm.Core/FanFilm.Core.csproj               |   9 +
+ src/FanFilm.Core/Models/MediaModels.cs             | 126 +++++++
+ src/FanFilm.Core/Models/ProviderModels.cs          | 101 ++++++
+ src/FanFilm.Core/Services/CacheService.cs          | 134 +++++++
+ src/FanFilm.Core/Services/HttpRetryHelper.cs       |  74 ++++
+ src/FanFilm.Core/Services/JsonStateStores.cs       | 264 ++++++++++++++
+ src/FanFilm.Core/Services/TitleNormalizer.cs       | 166 +++++++++
+ .../Api/FanFilmApiController.cs                    | 220 ++++++++++++
+ .../Configuration/PluginConfiguration.cs           |  74 ++++
+ .../Configuration/configPage.html                  | 189 ++++++++++
+ .../Configuration/explorerPage.html                | 107 ++++++
+ .../FanFilm.Jellyfin.Plugin.csproj                 |  38 ++
+ src/FanFilm.Jellyfin.Plugin/Plugin.cs              |  53 +++
+ .../PluginServiceRegistrator.cs                    |  65 ++++
+ .../Providers/FanFilmMetadataProviders.cs          | 259 ++++++++++++++
+ .../Tasks/FanFilmScheduledTasks.cs                 |  39 ++
+ src/FanFilm.Metadata/FanFilm.Metadata.csproj       |  14 +
+ src/FanFilm.Metadata/MetadataService.cs            | 196 ++++++++++
+ src/FanFilm.Metadata/TmdbClient.cs                 | 393 +++++++++++++++++++++
+ src/FanFilm.Metadata/TraktClient.cs                | 109 ++++++
+ src/FanFilm.Metadata/TvMazeClient.cs               | 154 ++++++++
+ src/FanFilm.Playback/FanFilm.Playback.csproj       |  16 +
+ src/FanFilm.Playback/LibraryExportService.cs       | 129 +++++++
+ src/FanFilm.Playback/PlaybackService.cs            |  42 +++
+ src/FanFilm.Providers/CustomFeedSourceProvider.cs  | 204 +++++++++++
+ src/FanFilm.Providers/FanFilm.Providers.csproj     |  14 +
+ src/FanFilm.Providers/ISourceProvider.cs           |  20 ++
+ .../LocalLibrarySourceProvider.cs                  | 175 +++++++++
+ src/FanFilm.Providers/OpenMediaCatalogProvider.cs  | 206 +++++++++++
+ src/FanFilm.Providers/ProviderRegistry.cs          | 117 ++++++
+ src/FanFilm.Providers/SourceAggregator.cs          | 138 ++++++++
+ src/FanFilm.Search/FanFilm.Search.csproj           |  15 +
+ src/FanFilm.Search/SearchService.cs                |  96 +++++
+ test-environment/docker-compose.yml                |  13 +
+ tests/Integration/FanFilm.Tests.Integration.csproj |  31 ++
+ tests/Integration/PipelineIntegrationTests.cs      | 140 ++++++++
+ tests/Unit/CoreTests.cs                            | 147 ++++++++
+ tests/Unit/FanFilm.Tests.Unit.csproj               |  31 ++
+ tests/Unit/ProviderTests.cs                        | 125 +++++++
+ 93 files changed, 5804 insertions(+)

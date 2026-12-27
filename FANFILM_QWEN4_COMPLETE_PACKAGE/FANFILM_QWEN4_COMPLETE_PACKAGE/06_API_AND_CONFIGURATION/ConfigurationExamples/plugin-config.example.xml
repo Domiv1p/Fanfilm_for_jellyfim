@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ConfigVersion>2</ConfigVersion>
+  <PreferredLanguage>pl</PreferredLanguage>
+  <MetadataLanguage>pl-PL</MetadataLanguage>
+  <Region>PL</Region>
+  <TmdbApiKey>YOUR_TMDB_API_KEY</TmdbApiKey>
+  <TraktClientId>YOUR_TRAKT_CLIENT_ID</TraktClientId>
+  <TraktAccessToken>YOUR_TRAKT_ACCESS_TOKEN</TraktAccessToken>
+  <FanartApiKey>YOUR_FANART_API_KEY</FanartApiKey>
+  <OpenSubtitlesApiKey>YOUR_OPENSUBTITLES_API_KEY</OpenSubtitlesApiKey>
+  <EnableInternetArchiveProvider>true</EnableInternetArchiveProvider>
+  <EnableLocalLibraryProvider>true</EnableLocalLibraryProvider>
+  <EnableCustomFeedProvider>false</EnableCustomFeedProvider>
+  <EnableDemoCatalog>false</EnableDemoCatalog>
+  <LocalLibraryPathsCsv></LocalLibraryPathsCsv>
+  <CustomFeedUrlsCsv></CustomFeedUrlsCsv>
+  <AllowlistedFeedHostsCsv></AllowlistedFeedHostsCsv>
+  <MaxFeedSizeBytes>5242880</MaxFeedSizeBytes>
+  <ProviderTimeoutSeconds>10</ProviderTimeoutSeconds>
+  <MinimumQuality>0</MinimumQuality>
+  <PreferredAudioLanguagesCsv>pl,en</PreferredAudioLanguagesCsv>
+  <SortSourcesByQuality>true</SortSourcesByQuality>
+  <MetadataCacheMinutes>360</MetadataCacheMinutes>
+  <SearchCacheMinutes>30</SearchCacheMinutes>
+  <CatalogCacheMinutes>120</CatalogCacheMinutes>
+  <SourceCacheMinutes>15</SourceCacheMinutes>
+  <StrmExportPath>/media/fanfilm-strm</StrmExportPath>
+  <AutoCreateNfoFiles>true</AutoCreateNfoFiles>
+  <LogLevel>Information</LogLevel>
+</PluginConfiguration>

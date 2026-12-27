@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>FanFilm.Jellyfin.Plugin</RootNamespace>
+    <AssemblyName>FanFilm.Jellyfin.Plugin</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>4.0.0</Version>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Jellyfin.Controller" Version="12.4.0">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+    <PackageReference Include="Jellyfin.Model" Version="12.4.0">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FanFilm.Core\FanFilm.Core.csproj" />
+    <ProjectReference Include="..\FanFilm.Configuration\FanFilm.Configuration.csproj" />
+    <ProjectReference Include="..\FanFilm.Metadata\FanFilm.Metadata.csproj" />
+    <ProjectReference Include="..\FanFilm.Providers\FanFilm.Providers.csproj" />
+    <ProjectReference Include="..\FanFilm.Search\FanFilm.Search.csproj" />
+    <ProjectReference Include="..\FanFilm.Catalog\FanFilm.Catalog.csproj" />
+    <ProjectReference Include="..\FanFilm.Playback\FanFilm.Playback.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Configuration\configPage.html" />
+    <EmbeddedResource Include="Configuration\explorerPage.html" />
+  </ItemGroup>
+
+</Project>

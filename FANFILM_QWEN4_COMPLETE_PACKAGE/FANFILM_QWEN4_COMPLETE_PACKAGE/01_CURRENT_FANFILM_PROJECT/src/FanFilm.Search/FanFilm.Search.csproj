@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FanFilm.Core\FanFilm.Core.csproj" />
+    <ProjectReference Include="..\FanFilm.Configuration\FanFilm.Configuration.csproj" />
+    <ProjectReference Include="..\FanFilm.Metadata\FanFilm.Metadata.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

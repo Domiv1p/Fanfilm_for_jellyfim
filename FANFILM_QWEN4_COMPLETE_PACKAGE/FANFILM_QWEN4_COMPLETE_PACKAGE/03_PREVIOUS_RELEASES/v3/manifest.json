@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "a4f7c912-8b3d-4e56-9a10-7c2e5f8d3b41",
+    "name": "FanFilm for Jellyfin",
+    "overview": "Complete FanFilm ecosystem natively for Jellyfin.",
+    "description": "Independent Jellyfin recreation of FanFilm without Kodi.",
+    "owner": "FanFilm-for-Jellyfin",
+    "category": "General",
+    "versions": [
+      {
+        "version": "3.0.0.0",
+        "changelog": "Initial native Jellyfin 12.4 release.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "FanFilm.Jellyfin.Plugin-3.0.0.0.zip",
+        "checksum": "7e2af272a138aee8cc891ac0921d6985",
+        "timestamp": "2026-12-27T11:40:23Z"
+      }
+    ]
+  }
+]

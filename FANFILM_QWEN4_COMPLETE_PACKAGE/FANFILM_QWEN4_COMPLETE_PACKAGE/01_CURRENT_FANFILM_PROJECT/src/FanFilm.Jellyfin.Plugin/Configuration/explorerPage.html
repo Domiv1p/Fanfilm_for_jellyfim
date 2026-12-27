@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>FanFilm Explorer</title>
+  <style>
+    .ff-btn:focus, .ff-card:focus, .ff-tab:focus {
+      outline: 3px solid #00a4dc !important;
+      outline-offset: 2px;
+      box-shadow: 0 0 0 4px rgba(0, 164, 220, 0.3);
+    }
+    .ff-nav { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
+    .ff-tab { background:#242424; color:#e5e5e5; border:1px solid #3a3a3a; border-radius:6px; padding:10px 16px; cursor:pointer; font-size:0.95em; }
+    .ff-tab.active { background:#00a4dc; color:#fff; border-color:#00a4dc; }
+    .ff-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:16px; margin-top:12px; }
+    .ff-card { background:#1e1e1e; border:1px solid #2e2e2e; border-radius:10px; overflow:hidden; display:flex; flex-direction:column; cursor:pointer; transition:transform .12s ease; }
+    .ff-card:hover { transform:translateY(-2px); border-color:#00a4dc; }
+    .ff-poster { width:100%; height:260px; object-fit:cover; background:#141414; }
+    .ff-card-body { padding:12px; display:flex; flex-direction:column; gap:6px; flex:1; }
+    .ff-badge { display:inline-block; padding:2px 7px; font-size:0.75em; border-radius:4px; background:#333; color:#ddd; margin-right:4px; }
+    .ff-badge.demo { background:#7c3aed; color:#fff; }
+    .ff-panel { margin-top:20px; padding:18px; background:#181818; border:1px solid #333; border-radius:10px; }
+    .ff-status { padding:10px 12px; background:#1b2430; border-left:3px solid #00a4dc; border-radius:4px; margin:10px 0; color:#d8e6f2; }
+  </style>
+</head>
+<body>
+  <div id="fanfilmExplorerPage" data-role="page" class="page type-interior pluginConfigurationPage">
+    <div data-role="content">
+      <div class="content-primary" style="max-width: 1320px;">
+        <h2 class="sectionTitle">FanFilm Explorer</h2>
+        <p class="fieldDescription">Real keyless Public Domain movies (Internet Archive), keyless TV schedule &amp; seasons (TVMaze), optional TMDb/Trakt catalogs, SSRF-hardened custom feeds, per-user history &amp; favorites, inline playback, and native Jellyfin <code>.strm</code> export.</p>
+
+        <div class="ff-nav" role="tablist" aria-label="FanFilm Navigation">
+          <button class="ff-tab active" data-tab="public_domain" tabindex="0">Public Domain Movies</button>
+          <button class="ff-tab" data-tab="airing_today" tabindex="0">TV Airing Today</button>
+          <button class="ff-tab" data-tab="trending_mv" tabindex="0">Trending Movies</button>
+          <button class="ff-tab" data-tab="trending_tv" tabindex="0">Trending Series</button>
+          <button class="ff-tab" data-tab="favorites" tabindex="0">Favorites</button>
+          <button class="ff-tab" data-tab="history" tabindex="0">History</button>
+          <button class="ff-tab" data-tab="providers" tabindex="0">Providers</button>
+        </div>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin:12px 0;">
+          <input id="ffSearchInput" is="emby-input" type="text" placeholder="Search movies or TV series..." style="flex:1; min-width:220px;" />
+          <input id="ffYearInput" is="emby-input" type="number" placeholder="Year" style="width:100px;" />
+          <select id="ffTypeSelect" is="emby-select" style="width:140px;">
+            <option value="Movie">Movies</option>
+            <option value="Series">TV Series</option>
+          </select>
+          <button id="ffSearchBtn" is="emby-button" type="button" class="raised button-submit ff-btn">Search</button>
+        </div>
+
+        <div id="ffStatus" class="ff-status" role="status" aria-live="polite">Loading Public Domain Movies...</div>
+        <div id="ffGrid" class="ff-grid"></div>
+        <div id="ffDetailsPanel" class="ff-panel" style="display:none;"></div>
+        <div id="ffPlayerPanel" class="ff-panel" style="display:none;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <h3 id="ffPlayerTitle" style="margin:0;">Player</h3>
+            <button id="ffPlayerClose" is="emby-button" type="button" class="raised ff-btn">Close Player</button>
+          </div>
+          <video id="ffVideo" controls style="width:100%; max-height:60vh; background:#000; border-radius:8px;"></video>
+          <div id="ffPlayerError" style="color:#ff8a8a; margin-top:8px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+      (function () {
+        var grid = document.getElementById('ffGrid');
+        var statusEl = document.getElementById('ffStatus');
+        var detailsPanel = document.getElementById('ffDetailsPanel');
+        var playerPanel = document.getElementById('ffPlayerPanel');
+        var videoEl = document.getElementById('ffVideo');
+        var playerTitle = document.getElementById('ffPlayerTitle');
+        var playerError = document.getElementById('ffPlayerError');
+
+        function setStatus(msg) { statusEl.textContent = msg; }
+
+        function setActiveTab(name) {
+          document.querySelectorAll('.ff-tab').forEach(function (t) {
+            t.classList.toggle('active', t.getAttribute('data-tab') === name);
+          });
+        }
+
+        function esc(s) {
+          var d = document.createElement('div');
+          d.textContent = s == null ? '' : String(s);
+          return d.innerHTML;
+        }
+
+        function playSource(title, url) {
+          playerPanel.style.display = 'block';
+          playerTitle.textContent = title;
+          playerError.textContent = '';
+          videoEl.src = url;
+          videoEl.play().catch(function () {
+            playerError.textContent = 'Browser could not auto-play this stream. Press Play or open the URL directly.';
+          });
+          playerPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        document.getElementById('ffPlayerClose').addEventListener('click', function () {
+          videoEl.pause();
+          videoEl.removeAttribute('src');
+          videoEl.load();
+          playerPanel.style.display = 'none';
+        });
+
+        function renderItems(items, sourceLabel, statusMessage) {
+          grid.innerHTML = '';
+          detailsPanel.style.display = 'none';
+          var text = items.length + ' result(s) • Source: ' + sourceLabel;
+          if (statusMessage) text += ' — ' + statusMessage;
+          setStatus(text);
+
+          items.forEach(function (item) {
+            var card = document.createElement('div');
+            card.className = 'ff-card';
+            card.setAttribute('tabindex', '0');
+            var imgHtml = item.PosterUrl
+              ? '<img class="ff-poster" loading="lazy" src="' + esc(item.PosterUrl) + '" alt="' + esc(item.Title) + '" onerror="this.style.display=\'none\'" />'
+              : '<div class="ff-poster" style="display:flex;align-items:center;justify-content:center;color:#666;">No Poster</div>';
+            var badges = '<span class="ff-badge">' + esc(item.MediaType) + '</span>';
+            if (item.IsDemo) badges += '<span class="ff-badge demo">DEMO</span>';
+            if (item.Rating) badges += '<span class="ff-badge">★ ' + Number(item.Rating).toFixed(1) + '</span>';
+
+            card.innerHTML = imgHtml
+              + '<div class="ff-card-body">'
+              + '<div>' + badges + '</div>'
+              + '<div style="font-weight:600;">' + esc(item.Title) + (item.Year ? ' (' + esc(item.Year) + ')' : '') + '</div>'
+              + '<div style="font-size:0.82em;color:#aaa;flex:1;">' + esc((item.Overview || '').slice(0, 110)) + '</div>'
+              + '</div>';
+            card.addEventListener('click', function () { openDetails(item); });
+            card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openDetails(item); } });
+            grid.appendChild(card);
+          });
+        }
+
+        function openDetails(item) {
+          detailsPanel.style.display = 'block';
+          detailsPanel.innerHTML = '<div style="display:flex; gap:16px; flex-wrap:wrap;">'
+            + (item.PosterUrl ? '<img src="' + esc(item.PosterUrl) + '" style="width:160px;border-radius:8px;" />' : '')
+            + '<div style="flex:1;min-width:240px;">'
+            + '<h2 style="margin-top:0;">' + esc(item.Title) + (item.Year ? ' (' + esc(item.Year) + ')' : '') + '</h2>'
+            + '<p style="color:#ccc;">' + esc(item.Overview || 'No description available.') + '</p>'
+            + '<div style="display:flex; gap:8px; flex-wrap:wrap;">'
+            + '<button id="ffBtnFav" is="emby-button" class="raised ff-btn">Add to Favorites</button>'
+            + '<button id="ffBtnFindSrc" is="emby-button" class="raised button-submit ff-btn">Find Sources</button>'
+            + (item.MediaType === 'Series' ? '<button id="ffBtnSeasons" is="emby-button" class="raised ff-btn">Load Seasons &amp; Episodes</button>' : '')
+            + '</div></div></div>'
+            + '<div id="ffSeasonsBox" style="margin-top:16px;"></div>'
+            + '<div id="ffSourcesBox" style="margin-top:16px;"></div>';
+
+          document.getElementById('ffBtnFav').addEventListener('click', function () {
+            ApiClient.ajax({ type: 'POST', url: ApiClient.getUrl('FanFilm/Favorites'), data: JSON.stringify(item), contentType: 'application/json' })
+              .then(function () { setStatus('Saved "' + item.Title + '" to your Favorites.'); });
+          });
+
+          document.getElementById('ffBtnFindSrc').addEventListener('click', function () {
+            loadSources(item.Title, item.MediaType, item.Year, null, null, item);
+          });
+
+          var seasonsBtn = document.getElementById('ffBtnSeasons');
+          if (seasonsBtn) {
+            seasonsBtn.addEventListener('click', function () { loadSeasons(item); });
+          }
+
+          detailsPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function loadSeasons(item) {
+          var box = document.getElementById('ffSeasonsBox');
+          box.innerHTML = 'Loading seasons...';
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Series/' + encodeURIComponent(item.Id) + '/Seasons')).then(function (seasons) {
+            if (!seasons.length) { box.innerHTML = '<p>No seasons found.</p>'; return; }
+            box.innerHTML = '<h3>Seasons</h3><div id="ffSeasonBtns" class="ff-nav"></div><div id="ffEpisodesList"></div>';
+            var sBtns = document.getElementById('ffSeasonBtns');
+            seasons.forEach(function (s) {
+              var b = document.createElement('button');
+              b.className = 'ff-tab';
+              b.textContent = s.Name + ' (' + s.EpisodeCount + ')';
+              b.onclick = function () { loadEpisodes(item, s.SeasonNumber); };
+              sBtns.appendChild(b);
+            });
+          });
+        }
+
+        function loadEpisodes(item, seasonNum) {
+          var list = document.getElementById('ffEpisodesList');
+          list.innerHTML = 'Loading episodes...';
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Series/' + encodeURIComponent(item.Id) + '/Seasons/' + seasonNum + '/Episodes')).then(function (eps) {
+            if (!eps.length) { list.innerHTML = '<p>No episodes found for this season.</p>'; return; }
+            list.innerHTML = eps.map(function (ep) {
+              return '<div style="padding:8px 0;border-bottom:1px solid #2d2d2d;display:flex;justify-content:space-between;align-items:center;gap:10px;">'
+                + '<div><b>S' + String(ep.SeasonNumber).padStart(2,'0') + 'E' + String(ep.EpisodeNumber).padStart(2,'0') + '</b> — ' + esc(ep.Name)
+                + (ep.AirDate ? ' <span style="color:#888;">(' + esc(ep.AirDate) + ')</span>' : '') + '</div>'
+                + '<button class="raised button-submit ff-btn" data-ep="' + ep.EpisodeNumber + '" data-epname="' + esc(ep.Name) + '">Find Sources</button>'
+                + '</div>';
+            }).join('');
+            list.querySelectorAll('button[data-ep]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                loadSources(item.Title, 'Episode', item.Year, seasonNum, parseInt(btn.getAttribute('data-ep'), 10), item, btn.getAttribute('data-epname'));
+              });
+            });
+          });
+        }
+
+        function loadSources(title, mediaType, year, season, episode, item, epTitle) {
+          var box = document.getElementById('ffSourcesBox');
+          box.innerHTML = 'Searching authorized sources...';
+          var params = { title: title, mediaType: mediaType };
+          if (year) params.year = year;
+          if (season !== null && season !== undefined) params.season = season;
+          if (episode !== null && episode !== undefined) params.episode = episode;
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Sources', params)).then(function (res) {
+            if (!res.Sources.length) {
+              box.innerHTML = '<p style="color:#ccc;">No authorized sources found for this title.</p>';
+              return;
+            }
+            box.innerHTML = '<h3>Available Sources (' + res.Sources.length + ')</h3>';
+            res.Sources.forEach(function (src) {
+              var row = document.createElement('div');
+              row.style.cssText = 'padding:10px 0; border-bottom:1px solid #333; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;';
+              var sizeMb = src.FileSizeBytes ? (src.FileSizeBytes / (1024 * 1024)).toFixed(0) + ' MB' : 'unknown size';
+              row.innerHTML = '<div><b>' + esc(src.Title) + '</b><br/><span style="color:#aaa;font-size:0.85em;">'
+                + esc(src.ProviderName) + ' • ' + esc(src.QualityLabel) + ' • ' + esc(src.Language)
+                + ' • ' + esc(src.StreamType) + ' • ' + esc(sizeMb) + '</span></div>'
+                + '<div style="display:flex; gap:8px;">'
+                + '<button class="raised button-submit ff-btn ff-play">Play</button>'
+                + '<button class="raised ff-btn ff-export">Export .strm</button>'
+                + '</div>';
+              row.querySelector('.ff-play').addEventListener('click', function () {
+                playSource(src.Title, ApiClient.getUrl('FanFilm/Stream/' + encodeURIComponent(src.Id)));
+              });
+              row.querySelector('.ff-export').addEventListener('click', function () {
+                var isEp = mediaType === 'Episode';
+                var endpoint = isEp ? 'FanFilm/Library/ExportEpisode' : 'FanFilm/Library/ExportMovie';
+                var payload = isEp
+                  ? { Series: item, SeasonNumber: season, EpisodeNumber: episode, EpisodeTitle: epTitle || ('Episode ' + episode), SourceId: src.Id }
+                  : { Item: item, SourceId: src.Id };
+                ApiClient.ajax({ type: 'POST', url: ApiClient.getUrl(endpoint), data: JSON.stringify(payload), contentType: 'application/json' })
+                  .then(function (r) { setStatus(r.Message || 'Exported to Jellyfin library.'); })
+                  .catch(function () { setStatus('Export failed: verify StrmExportPath in FanFilm Settings.'); });
+              });
+              box.appendChild(row);
+            });
+          });
+        }
+
+        function loadCatalog(categoryId, mediaType) {
+          setStatus('Loading ' + categoryId + '...');
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Catalog/' + categoryId, { mediaType: mediaType }))
+            .then(function (page) { renderItems(page.Items || [], page.Source || categoryId, page.StatusMessage); });
+        }
+
+        function loadFavorites() {
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Favorites')).then(function (list) {
+            renderItems(list.map(function (f) { return f.Item; }), 'user-favorites', list.length ? '' : 'No favorites saved yet.');
+          });
+        }
+
+        function loadHistory() {
+          grid.innerHTML = ''; detailsPanel.style.display = 'none';
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Search/History')).then(function (list) {
+            setStatus(list.length + ' search history item(s) for current user');
+            detailsPanel.style.display = 'block';
+            if (!list.length) { detailsPanel.innerHTML = '<p>Search history is empty.</p>'; return; }
+            detailsPanel.innerHTML = '<h3>Search History</h3>' + list.map(function (h) {
+              return '<div style="padding:8px 0;border-bottom:1px solid #333;"><b>' + esc(h.Query) + '</b> • ' + esc(h.MediaType || 'Any') + ' • hits: ' + h.HitCount + '</div>';
+            }).join('');
+          });
+        }
+
+        function loadProviders() {
+          grid.innerHTML = ''; detailsPanel.style.display = 'none';
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Providers/Health')).then(function (health) {
+            setStatus('Provider health checked live');
+            detailsPanel.style.display = 'block';
+            detailsPanel.innerHTML = '<h3>Active Provider Health</h3>' + health.map(function (h) {
+              var color = h.Healthy ? '#4ade80' : (h.Enabled ? '#f87171' : '#9ca3af');
+              return '<div style="padding:8px 0;border-bottom:1px solid #333;">'
+                + '<span style="color:' + color + ';font-weight:700;">● ' + esc(h.Status) + '</span> '
+                + '<b>' + esc(h.ProviderName) + '</b> — ' + esc(h.Message)
+                + ' <span style="color:#888;">(' + h.LatencyMs + ' ms)</span></div>';
+            }).join('');
+          });
+        }
+
+        document.querySelectorAll('.ff-tab').forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            var name = tab.getAttribute('data-tab');
+            setActiveTab(name);
+            if (name === 'public_domain') loadCatalog('public_domain', 'Movie');
+            else if (name === 'airing_today') loadCatalog('airing_today', 'Series');
+            else if (name === 'trending_mv') loadCatalog('trending', 'Movie');
+            else if (name === 'trending_tv') loadCatalog('trending', 'Series');
+            else if (name === 'favorites') loadFavorites();
+            else if (name === 'history') loadHistory();
+            else if (name === 'providers') loadProviders();
+          });
+        });
+
+        document.getElementById('ffSearchBtn').addEventListener('click', function () {
+          var q = document.getElementById('ffSearchInput').value.trim();
+          if (!q) return;
+          var year = document.getElementById('ffYearInput').value.trim();
+          var mt = document.getElementById('ffTypeSelect').value;
+          var params = { query: q, mediaType: mt };
+          if (year) params.year = year;
+          setActiveTab('');
+          setStatus('Searching for "' + q + '"...');
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Search', params)).then(function (page) {
+            renderItems(page.Items || [], page.Source || 'search', page.StatusMessage);
+          });
+        });
+
+        document.getElementById('fanfilmExplorerPage').addEventListener('pageshow', function () {
+          loadCatalog('public_domain', 'Movie');
+        });
+      })();
+    </script>
+  </div>
+</body>
+</html>

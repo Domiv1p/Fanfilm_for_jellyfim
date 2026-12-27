@@ -1,0 +1,50 @@
+{
+  "generatedAtUtc": "2026-12-27T11:53:07.152554+00:00",
+  "generator": "scripts/build_canonical_inventory.py",
+  "rawOriginalPythonFilesScanned": 428,
+  "totalUniqueCanonicalEntries": 420,
+  "statusCounts": {
+    "BLOCKED_LEGAL": 257,
+    "BLOCKED_TECHNICAL": 19,
+    "DUPLICATE_ALIAS": 49,
+    "MIGRATED_AND_TESTED": 39,
+    "NEEDS_AUTHENTICATION": 21,
+    "NEEDS_USER_CONFIGURATION": 7,
+    "OBSOLETE": 21,
+    "PARTIALLY_MIGRATED": 3,
+    "UNAVAILABLE_EXTERNAL_SERVICE": 4
+  },
+  "categoryCounts": {
+    "demo-provider": 1,
+    "indexer": 8,
+    "indexer-legacy-2017": 2,
+    "mrknow-host": 24,
+    "new-legal-provider": 1,
+    "ptw-library": 58,
+    "resolver-fanfilm-2017": 89,
+    "resolver-urlresolver9": 161,
+    "resolver-urlresolver9-disabled": 2,
+    "source-en": 32,
+    "source-legacy-2017": 6,
+    "source-legacy-disabled": 15,
+    "source-pl": 21
+  },
+  "sourceTrees": [
+    "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/sources/pl",
+    "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/sources/en",
+    "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/indexers",
+    "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/indexers/justwatch",
+    "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/indexers/jwgraph",
+    "original-fanfilm/fanfilm-latest/script.module.ptw-2023.13.01.0/lib/ptw/libraries",
+    "original-fanfilm/filmkodi/plugin.video.fanfilm/resources/lib/sources",
+    "original-fanfilm/filmkodi/plugin.video.fanfilm/resources/lib/sources/disabled",
+    "original-fanfilm/filmkodi/plugin.video.fanfilm/resources/lib/indexers",
+    "original-fanfilm/filmkodi/plugin.video.fanfilm/resources/lib/resolvers",
+    "original-fanfilm/filmkodi/plugin.video.mrknow/host",
+    "original-fanfilm/filmkodi/script.mrknow.urlresolver/lib/urlresolver9/plugins",
+    "original-fanfilm/filmkodi/script.mrknow.urlresolver/lib/urlresolver9/plugins/disabled"
+  ],
+  "secondPassAuditApplied": true,
+  "version": "4.0.0.0",
+  "v4RefinementApplied": true
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>FanFilm for Jellyfin — Settings (v2.0)</title>
+</head>
+<body>
+  <div id="fanfilmConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-checkbox,emby-select">
+    <div data-role="content">
+      <div class="content-primary" style="max-width:900px;">
+        <form id="fanfilmConfigForm">
+          <div class="sectionTitleContainer flex align-items-center">
+            <h2 class="sectionTitle">FanFilm for Jellyfin — Configuration (v2.0)</h2>
+          </div>
+          <p class="fieldDescription">Native Jellyfin 12.4 recreation of FanFilm. Private API keys are never embedded and are redacted in diagnostics.</p>
+
+          <h3>General &amp; Language</h3>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="PreferredLanguage">Preferred Language (e.g. pl, en)</label><input id="PreferredLanguage" is="emby-input" type="text" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="MetadataLanguage">Metadata Language (e.g. pl-PL, en-US)</label><input id="MetadataLanguage" is="emby-input" type="text" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="Region">Region (ISO-3166-1, e.g. PL, US)</label><input id="Region" is="emby-input" type="text" /></div>
+
+          <h3>External Metadata Integrations (Optional User Keys)</h3>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="TmdbApiKey">TMDb v3 API Key</label><input id="TmdbApiKey" is="emby-input" type="password" autocomplete="off" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="TraktClientId">Trakt Client ID</label><input id="TraktClientId" is="emby-input" type="password" autocomplete="off" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="FanartApiKey">Fanart.tv API Key</label><input id="FanartApiKey" is="emby-input" type="password" autocomplete="off" /></div>
+
+          <h3>Authorized Source Providers</h3>
+          <div class="checkboxContainer"><label class="emby-checkbox-label"><input id="EnableInternetArchiveProvider" is="emby-checkbox" type="checkbox" /><span>Enable Internet Archive Public Domain Movies (keyless, real MP4 catalog)</span></label></div>
+          <div class="checkboxContainer"><label class="emby-checkbox-label"><input id="EnableLocalLibraryProvider" is="emby-checkbox" type="checkbox" /><span>Enable Local Library / Downloads Scanner (with sidecar .srt/.vtt subtitles)</span></label></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="LocalLibraryPathsCsv">Local Library Paths (comma-separated)</label><input id="LocalLibraryPathsCsv" is="emby-input" type="text" /></div>
+          <div class="checkboxContainer"><label class="emby-checkbox-label"><input id="EnableCustomFeedProvider" is="emby-checkbox" type="checkbox" /><span>Enable Custom Authorized Feeds (JSON / M3U, SSRF-hardened)</span></label></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="CustomFeedUrlsCsv">Custom Feed URLs (comma-separated HTTP/HTTPS)</label><input id="CustomFeedUrlsCsv" is="emby-input" type="text" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="AllowlistedFeedHostsCsv">SSRF Allowlisted Hosts (optional exact hosts, e.g. my-nas.local)</label><input id="AllowlistedFeedHostsCsv" is="emby-input" type="text" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="MaxFeedSizeBytes">Max Feed Response Size (bytes)</label><input id="MaxFeedSizeBytes" is="emby-input" type="number" min="1024" max="52428800" /></div>
+          <div class="checkboxContainer"><label class="emby-checkbox-label"><input id="EnableDemoCatalog" is="emby-checkbox" type="checkbox" /><span>Enable [DEMO] Open Media Test Catalog (off by default in production)</span></label></div>
+
+          <h3>Playback, Quality &amp; Library Export (.strm + .nfo)</h3>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="PreferredAudioLanguagesCsv">Preferred Audio Languages (comma-separated)</label><input id="PreferredAudioLanguagesCsv" is="emby-input" type="text" /></div>
+          <div class="selectContainer">
+            <label class="selectLabel" for="MinimumQuality">Minimum Source Quality</label>
+            <select id="MinimumQuality" is="emby-select">
+              <option value="0">Any (include unknown)</option>
+              <option value="480">480p (SD)</option>
+              <option value="720">720p (HD)</option>
+              <option value="1080">1080p (Full HD)</option>
+              <option value="2160">2160p (4K)</option>
+            </select>
+          </div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="ProviderTimeoutSeconds">Provider Timeout (seconds)</label><input id="ProviderTimeoutSeconds" is="emby-input" type="number" min="1" max="120" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="StrmExportPath">Export Folder Path (add as Jellyfin library)</label><input id="StrmExportPath" is="emby-input" type="text" /></div>
+          <div class="checkboxContainer"><label class="emby-checkbox-label"><input id="AutoCreateNfoFiles" is="emby-checkbox" type="checkbox" /><span>Generate .nfo files (movie.nfo / tvshow.nfo / episode.nfo)</span></label></div>
+
+          <h3>Caching (Minutes)</h3>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="MetadataCacheMinutes">Metadata Cache TTL</label><input id="MetadataCacheMinutes" is="emby-input" type="number" min="0" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="SearchCacheMinutes">Search Cache TTL</label><input id="SearchCacheMinutes" is="emby-input" type="number" min="0" /></div>
+          <div class="inputContainer"><label class="inputLabel inputLabelUnfocused" for="CatalogCacheMinutes">Catalog Cache TTL</label><input id="CatalogCacheMinutes" is="emby-input" type="number" min="0" /></div>
+
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
+            <button is="emby-button" type="submit" class="raised button-submit emby-button"><span>Save Settings</span></button>
+            <button id="ffDiagBtn" is="emby-button" type="button" class="raised emby-button"><span>Run Diagnostics &amp; Provider Health</span></button>
+            <button id="ffClearCacheBtn" is="emby-button" type="button" class="raised emby-button"><span>Clear Cache</span></button>
+          </div>
+        </form>
+        <pre id="ffDiagOutput" style="margin-top:18px; padding:12px; background:#141414; border-radius:8px; overflow:auto; display:none; font-size:0.85em;"></pre>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+      (function () {
+        var pluginId = 'a4f7c912-8b3d-4e56-9a10-7c2e5f8d3b41';
+        var diagOut = document.getElementById('ffDiagOutput');
+
+        document.getElementById('fanfilmConfigPage').addEventListener('pageshow', function () {
+          Dashboard.showLoadingMsg();
+          ApiClient.getPluginConfiguration(pluginId).then(function (cfg) {
+            document.getElementById('PreferredLanguage').value = cfg.PreferredLanguage || 'pl';
+            document.getElementById('MetadataLanguage').value = cfg.MetadataLanguage || 'pl-PL';
+            document.getElementById('Region').value = cfg.Region || 'PL';
+            document.getElementById('TmdbApiKey').value = cfg.TmdbApiKey || '';
+            document.getElementById('TraktClientId').value = cfg.TraktClientId || '';
+            document.getElementById('FanartApiKey').value = cfg.FanartApiKey || '';
+            document.getElementById('EnableInternetArchiveProvider').checked = cfg.EnableInternetArchiveProvider !== false;
+            document.getElementById('EnableLocalLibraryProvider').checked = cfg.EnableLocalLibraryProvider !== false;
+            document.getElementById('LocalLibraryPathsCsv').value = cfg.LocalLibraryPathsCsv || '';
+            document.getElementById('EnableCustomFeedProvider').checked = cfg.EnableCustomFeedProvider !== false;
+            document.getElementById('CustomFeedUrlsCsv').value = cfg.CustomFeedUrlsCsv || '';
+            document.getElementById('AllowlistedFeedHostsCsv').value = cfg.AllowlistedFeedHostsCsv || '';
+            document.getElementById('MaxFeedSizeBytes').value = String(cfg.MaxFeedSizeBytes ?? 5242880);
+            document.getElementById('EnableDemoCatalog').checked = cfg.EnableDemoCatalog === true;
+            document.getElementById('PreferredAudioLanguagesCsv').value = cfg.PreferredAudioLanguagesCsv || 'pl,en';
+            document.getElementById('MinimumQuality').value = String(cfg.MinimumQuality ?? 0);
+            document.getElementById('ProviderTimeoutSeconds').value = String(cfg.ProviderTimeoutSeconds ?? 10);
+            document.getElementById('StrmExportPath').value = cfg.StrmExportPath || '';
+            document.getElementById('AutoCreateNfoFiles').checked = cfg.AutoCreateNfoFiles !== false;
+            document.getElementById('MetadataCacheMinutes').value = String(cfg.MetadataCacheMinutes ?? 360);
+            document.getElementById('SearchCacheMinutes').value = String(cfg.SearchCacheMinutes ?? 30);
+            document.getElementById('CatalogCacheMinutes').value = String(cfg.CatalogCacheMinutes ?? 120);
+            Dashboard.hideLoadingMsg();
+          });
+        });
+
+        document.getElementById('fanfilmConfigForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          Dashboard.showLoadingMsg();
+          ApiClient.getPluginConfiguration(pluginId).then(function (cfg) {
+            cfg.ConfigVersion = 2;
+            cfg.PreferredLanguage = document.getElementById('PreferredLanguage').value.trim();
+            cfg.MetadataLanguage = document.getElementById('MetadataLanguage').value.trim();
+            cfg.Region = document.getElementById('Region').value.trim();
+            cfg.TmdbApiKey = document.getElementById('TmdbApiKey').value.trim();
+            cfg.TraktClientId = document.getElementById('TraktClientId').value.trim();
+            cfg.FanartApiKey = document.getElementById('FanartApiKey').value.trim();
+            cfg.EnableInternetArchiveProvider = document.getElementById('EnableInternetArchiveProvider').checked;
+            cfg.EnableLocalLibraryProvider = document.getElementById('EnableLocalLibraryProvider').checked;
+            cfg.LocalLibraryPathsCsv = document.getElementById('LocalLibraryPathsCsv').value.trim();
+            cfg.EnableCustomFeedProvider = document.getElementById('EnableCustomFeedProvider').checked;
+            cfg.CustomFeedUrlsCsv = document.getElementById('CustomFeedUrlsCsv').value.trim();
+            cfg.AllowlistedFeedHostsCsv = document.getElementById('AllowlistedFeedHostsCsv').value.trim();
+            cfg.MaxFeedSizeBytes = parseInt(document.getElementById('MaxFeedSizeBytes').value, 10) || 5242880;
+            cfg.EnableDemoCatalog = document.getElementById('EnableDemoCatalog').checked;
+            cfg.PreferredAudioLanguagesCsv = document.getElementById('PreferredAudioLanguagesCsv').value.trim();
+            cfg.MinimumQuality = parseInt(document.getElementById('MinimumQuality').value, 10) || 0;
+            cfg.ProviderTimeoutSeconds = parseInt(document.getElementById('ProviderTimeoutSeconds').value, 10) || 10;
+            cfg.StrmExportPath = document.getElementById('StrmExportPath').value.trim();
+            cfg.AutoCreateNfoFiles = document.getElementById('AutoCreateNfoFiles').checked;
+            cfg.MetadataCacheMinutes = parseInt(document.getElementById('MetadataCacheMinutes').value, 10) || 0;
+            cfg.SearchCacheMinutes = parseInt(document.getElementById('SearchCacheMinutes').value, 10) || 0;
+            cfg.CatalogCacheMinutes = parseInt(document.getElementById('CatalogCacheMinutes').value, 10) || 0;
+            ApiClient.updatePluginConfiguration(pluginId, cfg).then(function (res) {
+              Dashboard.processPluginConfigurationUpdateResult(res);
+            });
+          });
+          return false;
+        });
+
+        document.getElementById('ffDiagBtn').addEventListener('click', function () {
+          diagOut.style.display = 'block';
+          diagOut.textContent = 'Running diagnostics...';
+          ApiClient.getJSON(ApiClient.getUrl('FanFilm/Diagnostics')).then(function (d) {
+            diagOut.textContent = JSON.stringify(d, null, 2);
+          }).catch(function (err) {
+            diagOut.textContent = 'Diagnostics error: ' + err;
+          });
+        });
+
+        document.getElementById('ffClearCacheBtn').addEventListener('click', function () {
+          ApiClient.ajax({ type: 'POST', url: ApiClient.getUrl('FanFilm/Cache/Clear') }).then(function () {
+            diagOut.style.display = 'block';
+            diagOut.textContent = 'Cache cleared successfully.';
+          });
+        });
+      })();
+    </script>
+  </div>
+</body>
+</html>

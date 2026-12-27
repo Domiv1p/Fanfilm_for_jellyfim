@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+builds/*.zip
+builds/*.tar.gz
+*.user
+*.suo
+.vs/
+.vscode/
+
+# Preserve original source outside generated caches
+original-fanfilm/zips19/
+original-fanfilm/fanfilm-latest/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime test data
+test-environment/config/
+test-environment/cache/
+test-environment/media/
