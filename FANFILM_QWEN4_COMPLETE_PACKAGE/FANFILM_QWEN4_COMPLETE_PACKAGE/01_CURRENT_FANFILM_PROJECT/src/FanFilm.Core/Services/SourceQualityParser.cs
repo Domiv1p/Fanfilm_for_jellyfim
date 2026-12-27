@@ -16,8 +16,19 @@ public static partial class SourceQualityParser
         ["2160p", "1440p", "1080p", "720p", "576p", "480p", "360p"];
 
     private static readonly string[] AudioTagTokens =
-        ["PL LEKTOR", "LEKTOR", "PL DUBBING", "DUBBING", "PL NAPISY", "NAPISY",
+        ["LEKTOR", "DUBBING", "NAPISY",
             "DOLBY 5.1", "DOLBY", "DDP5.1", "DDP", "AAC", "MP3", "AC3", "DTS"];
+
+    /// <summary>
+    /// Matches an optional Polish language marker followed by an audio-type word,
+    /// tolerating every separator legacy FanFilm releases use:
+    /// <c>PL.LEKTOR</c>, <c>PL LEKTOR</c>, <c>PL-LEKTOR</c>, <c>[PL Lektor]</c>,
+    /// and the bare <c>LEKTOR</c>. This replaces the Python
+    /// <c>"PL LEKTOR" in label</c> style checks, which silently dropped the
+    /// language marker whenever a release used a dot instead of a space.
+    /// </summary>
+    [GeneratedRegex(@"\b(?:PL[\s._-]+)?(LEKTOR|DUBBING|NAPISY)\b", RegexOptions.IgnoreCase | RegexOptions.Compiled)]
+    private static partial Regex PolishAudioRegex();
 
     private static readonly string[] ContainerTokens = ["MKV", "MP4", "AVI", "WMV", "MOV", "TS", "M2TS", "ISO"];
     private static readonly string[] CodecTokens = ["X264", "X265", "H264", "H265", "HEVC", "AV1", "XVID", "DIVX", "VP9"];
@@ -61,6 +72,33 @@ public static partial class SourceQualityParser
 
                 break;
             }
+
+            // No pixel height present: legacy FanFilm scrapers still emit bare
+            // "SD"/"HD" quality strings, which must map to a real tier rather than
+            // being silently dropped as Unknown.
+            if (result.Quality == Models.SourceQuality.Unknown)
+            {
+                if (upper.Contains("2160", StringComparison.Ordinal) || upper.Contains("4K", StringComparison.Ordinal))
+                {
+                    result.Quality = Models.SourceQuality.UHD4K;
+                    result.QualityLabel = "4K";
+                }
+                else if (upper.Contains("1080", StringComparison.Ordinal))
+                {
+                    result.Quality = Models.SourceQuality.FullHD1080;
+                    result.QualityLabel = "1080p";
+                }
+                else if (upper.Contains("720", StringComparison.Ordinal))
+                {
+                    result.Quality = Models.SourceQuality.HD720;
+                    result.QualityLabel = "720p";
+                }
+                else if (upper.Contains("SD", StringComparison.Ordinal) || upper.Contains("576", StringComparison.Ordinal) || upper.Contains("480", StringComparison.Ordinal))
+                {
+                    result.Quality = Models.SourceQuality.SD;
+                    result.QualityLabel = "SD";
+                }
+            }
         }
 
         foreach (var container in ContainerTokens)
@@ -91,12 +129,24 @@ public static partial class SourceQualityParser
             result.IsHdr = true;
         }
 
-        foreach (var audio in AudioTagTokens)
+        // Polish audio tags first: they carry the most specific information
+        // (language + type) and must win over generic audio codecs.
+        var polishAudio = PolishAudioRegex().Match(upper);
+        if (polishAudio.Success)
         {
-            if (ContainsToken(upper, audio))
+            var hasPolishMarker = polishAudio.Value.StartsWith("PL", StringComparison.OrdinalIgnoreCase);
+            var audioType = polishAudio.Groups[1].Value;
+            result.AudioTag = hasPolishMarker ? $"PL {audioType}" : audioType;
+        }
+        else
+        {
+            foreach (var audio in AudioTagTokens)
             {
-                result.AudioTag = audio;
-                break;
+                if (ContainsToken(upper, audio))
+                {
+                    result.AudioTag = audio;
+                    break;
+                }
             }
         }
 

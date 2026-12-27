@@ -143,6 +143,10 @@ public static partial class DomParser
             decoded = input;
         }
 
+        // &nbsp; (U+00A0) and other exotic spaces must collapse like ordinary whitespace,
+        // otherwise legacy FanFilm titles keep non-breaking spaces after entity decoding.
+        decoded = decoded.Replace('\u00A0', ' ').Replace('\u2007', ' ').Replace('\u202F', ' ');
+
         return WhitespaceRegex().Replace(decoded, " ").Trim();
     }
 
@@ -155,12 +159,18 @@ public static partial class DomParser
         }
 
         href = href.Trim();
-        if (Uri.TryCreate(href, UriKind.Absolute, out var absolute))
+
+        // Uri.TryCreate(..., UriKind.Absolute) also succeeds for a bare path by
+        // synthesising a file:// URI, so the scheme must be checked explicitly.
+        if (Uri.TryCreate(href, UriKind.Absolute, out var absolute) &&
+            (absolute.Scheme == Uri.UriSchemeHttp || absolute.Scheme == Uri.UriSchemeHttps))
         {
             return absolute.ToString();
         }
 
-        if (!string.IsNullOrWhiteSpace(baseUrl) && Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri))
+        if (!string.IsNullOrWhiteSpace(baseUrl) &&
+            Uri.TryCreate(baseUrl, UriKind.Absolute, out var baseUri) &&
+            (baseUri.Scheme == Uri.UriSchemeHttp || baseUri.Scheme == Uri.UriSchemeHttps))
         {
             return Uri.TryCreate(baseUri, href, out var combined) ? combined.ToString() : string.Empty;
         }
