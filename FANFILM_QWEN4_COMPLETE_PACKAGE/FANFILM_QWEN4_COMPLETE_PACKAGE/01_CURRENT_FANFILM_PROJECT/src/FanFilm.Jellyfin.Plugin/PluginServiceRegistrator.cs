@@ -4,6 +4,8 @@ using FanFilm.Core.Services;
 using FanFilm.Metadata;
 using FanFilm.Playback;
 using FanFilm.Providers;
+using FanFilm.Providers.Resolvers;
+using FanFilm.Providers.Scrapers;
 using FanFilm.Search;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Plugins;
@@ -44,12 +46,20 @@ public sealed class PluginServiceRegistrator : IPluginServiceRegistrator
         serviceCollection.AddSingleton<CustomFeedSourceProvider>();
         serviceCollection.AddSingleton<OpenMediaCatalogProvider>();
 
+        // --- Ported legacy FanFilm scrapers (resources/lib/sources/pl + /en) ---
+        // Each is a real ISourceProvider: DI, settings-driven enable/disable,
+        // per-provider health checks, SSRF-guarded HTTP and error isolation.
+        serviceCollection.AddSingleton<AnimeZoneProvider>();
+
+        serviceCollection.AddSingleton<ResolverEngine>();
+
         serviceCollection.AddSingleton<ProviderRegistry>(sp => new ProviderRegistry(
         [
             sp.GetRequiredService<InternetArchiveProvider>(),
             sp.GetRequiredService<LocalLibrarySourceProvider>(),
             sp.GetRequiredService<CustomFeedSourceProvider>(),
-            sp.GetRequiredService<OpenMediaCatalogProvider>()
+            sp.GetRequiredService<OpenMediaCatalogProvider>(),
+            sp.GetRequiredService<AnimeZoneProvider>()
         ]));
         serviceCollection.AddSingleton<SourceAggregator>();
 
