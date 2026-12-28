@@ -327,4 +327,92 @@ public sealed class ScraperLayerTests
         Assert.Contains("EnableResolverEngine", properties);
         Assert.Contains("LegacyScraperOverridesCount", properties);
     }
+
+    // ------------------------------------------------------------------
+    // PolishRestApiScraperBase (port of the 683-LOC nopremium/rapideo/twojlimit template)
+    // ------------------------------------------------------------------
+
+    [Theory]
+    [InlineData(0, "0 B")]
+    [InlineData(1023, "1023 B")]
+    [InlineData(1024, "1 KB")]
+    [InlineData(1536, "1.5 KB")]
+    [InlineData(1048576, "1 MB")]
+    [InlineData(1610612736, "1.5 GB")]
+    public void RecalculateSize_FormatsHumanReadableBytes(long bytes, string expected)
+    {
+        Assert.Equal(expected, PolishRestApiScraperBase.RecalculateSize(bytes));
+    }
+
+    [Fact]
+    public void NoPremiumProvider_DeclaresCorrectIdentityAndCapabilities()
+    {
+        var provider = new NoPremiumProvider(Settings(), new HttpClient(), NullLogger<NoPremiumProvider>.Instance);
+        var descriptor = provider.Descriptor;
+
+        Assert.Equal("pl-nopremium", descriptor.Id);
+        Assert.Equal("NoPremium", descriptor.Name);
+        Assert.Equal("pl", descriptor.Language);
+        Assert.True(descriptor.SupportsMovies);
+        Assert.True(descriptor.SupportsSeries);
+        Assert.Equal("resources/lib/sources/pl/nopremium.py", descriptor.OriginalSourceFile);
+        Assert.Equal("www.nopremium.pl", provider.ApiHost);
+        Assert.Equal(("nopremium.username", "nopremium.password"), provider.CredentialKeys);
+    }
+
+    [Fact]
+    public void RapideoProvider_DeclaresCorrectIdentityAndCapabilities()
+    {
+        var provider = new RapideoProvider(Settings(), new HttpClient(), NullLogger<RapideoProvider>.Instance);
+
+        Assert.Equal("pl-rapideo", provider.Descriptor.Id);
+        Assert.Equal("Rapideo", provider.Descriptor.Name);
+        Assert.Equal("www.rapideo.pl", provider.ApiHost);
+        Assert.Equal(("rapideo.username", "rapideo.password"), provider.CredentialKeys);
+    }
+
+    [Fact]
+    public void TwojLimitProvider_DeclaresCorrectIdentityAndCapabilities()
+    {
+        var provider = new TwojLimitProvider(Settings(), new HttpClient(), NullLogger<TwojLimitProvider>.Instance);
+
+        Assert.Equal("pl-twojlimit", provider.Descriptor.Id);
+        Assert.Equal("TwojLimit", provider.Descriptor.Name);
+        Assert.Equal("www.twojlimit.pl", provider.ApiHost);
+        Assert.Equal(("twojlimit.username", "twojlimit.password"), provider.CredentialKeys);
+    }
+
+    [Fact]
+    public void PolishRestApiScrapers_ShareTheSameEngineButDistinctIdentities()
+    {
+        var providers = new List<ISourceProvider>
+        {
+            new NoPremiumProvider(Settings(), new HttpClient(), NullLogger<NoPremiumProvider>.Instance),
+            new RapideoProvider(Settings(), new HttpClient(), NullLogger<RapideoProvider>.Instance),
+            new TwojLimitProvider(Settings(), new HttpClient(), NullLogger<TwojLimitProvider>.Instance)
+        };
+
+        // Each keeps its own host, setting keys and provenance…
+        Assert.Distinct(providers.Select(p => p.Descriptor.Id));
+        Assert.Distinct(providers.Select(p => p.Descriptor.OriginalSourceFile));
+        Assert.Distinct(providers.Select(p => ((PolishRestApiScraperBase)p).ApiHost));
+        Assert.Distinct(providers.Select(p => ((PolishRestApiScraperBase)p).CredentialKeys));
+
+        // …while sharing one language, capability set and the single Python template.
+        Assert.All(providers, p => Assert.Equal("pl", p.Descriptor.Language));
+        Assert.All(providers, p => Assert.True(p.Descriptor.SupportsMovies));
+        Assert.All(providers, p => Assert.All(((PolishRestApiScraperBase)p).Domains, d => Assert.EndsWith(".pl", d)));
+    }
+
+    [Fact]
+    public void FanFilmSettings_LegacyScraperCredentials_AreExposedInSummary()
+    {
+        var settings = new FanFilmSettings();
+        settings.LegacyScraperCredentials["nopremium.username"] = "user@example.com";
+
+        Assert.Single(settings.LegacyScraperCredentials);
+
+        var properties = settings.ToRedactedSummary().GetType().GetProperties().Select(p => p.Name);
+        Assert.Contains("LegacyScraperCredentialsCount", properties);
+    }
 }
