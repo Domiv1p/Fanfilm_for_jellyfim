@@ -33,6 +33,11 @@ public sealed class FanFilmSettings
     // scraper while the rest of the layer is off, or disable one noisy scraper.
     public Dictionary<string, bool> LegacyScraperOverrides { get; set; } = new(StringComparer.OrdinalIgnoreCase);
 
+    // Credentials for legacy scrapers that speak the Polish REST API protocol
+    // (nopremium.pl / rapideo.pl / twojlimit.pl). Keys mirror the original Kodi
+    // setting ids ("<host>.username" / "<host>.password"); values are never logged.
+    public Dictionary<string, string> LegacyScraperCredentials { get; set; } = new(StringComparer.OrdinalIgnoreCase);
+
     // Resolver layer (urlresolver9 port): legal/official resolvers only.
     public bool EnableResolverEngine { get; set; } = true;
 
@@ -114,6 +119,7 @@ public sealed class FanFilmSettings
         EnableCustomFeedProvider,
         EnableLegacyScrapers,
         LegacyScraperOverridesCount = LegacyScraperOverrides.Count,
+        LegacyScraperCredentialsCount = LegacyScraperCredentials.Count,
         EnableResolverEngine,
         EnableDemoCatalog,
         LocalLibraryPathsCount = LocalLibraryPaths.Count,

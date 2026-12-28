@@ -50,6 +50,9 @@ public sealed class PluginServiceRegistrator : IPluginServiceRegistrator
         // Each is a real ISourceProvider: DI, settings-driven enable/disable,
         // per-provider health checks, SSRF-guarded HTTP and error isolation.
         serviceCollection.AddSingleton<AnimeZoneProvider>();
+        serviceCollection.AddSingleton<NoPremiumProvider>();
+        serviceCollection.AddSingleton<RapideoProvider>();
+        serviceCollection.AddSingleton<TwojLimitProvider>();
 
         serviceCollection.AddSingleton<ResolverEngine>();
 
@@ -59,7 +62,10 @@ public sealed class PluginServiceRegistrator : IPluginServiceRegistrator
             sp.GetRequiredService<LocalLibrarySourceProvider>(),
             sp.GetRequiredService<CustomFeedSourceProvider>(),
             sp.GetRequiredService<OpenMediaCatalogProvider>(),
-            sp.GetRequiredService<AnimeZoneProvider>()
+            sp.GetRequiredService<AnimeZoneProvider>(),
+            sp.GetRequiredService<NoPremiumProvider>(),
+            sp.GetRequiredService<RapideoProvider>(),
+            sp.GetRequiredService<TwojLimitProvider>()
         ]));
         serviceCollection.AddSingleton<SourceAggregator>();
 
