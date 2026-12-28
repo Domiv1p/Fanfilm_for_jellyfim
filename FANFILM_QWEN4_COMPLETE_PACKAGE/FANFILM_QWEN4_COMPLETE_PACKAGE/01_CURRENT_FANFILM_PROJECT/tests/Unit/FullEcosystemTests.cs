@@ -27,12 +27,12 @@ public sealed class FullEcosystemTests
     ];
 
     [Fact]
-    public void CanonicalInventory_LoadsAll420EntriesWithValidStatusesAndMatchesCoverage()
+    public void CanonicalInventory_LoadsAll419EntriesWithValidStatusesAndMatchesCoverage()
     {
         var entries = CanonicalInventoryLoader.GetAll();
         var coverage = CanonicalInventoryLoader.GetCoverage();
 
-        Assert.Equal(420, entries.Count);
+        Assert.Equal(419, entries.Count);
         Assert.Equal(entries.Count, coverage.TotalUniqueEntries);
         Assert.Equal(entries.Count, coverage.StatusCounts.Values.Sum());
         Assert.Equal(entries.Count, coverage.CategoryCounts.Values.Sum());

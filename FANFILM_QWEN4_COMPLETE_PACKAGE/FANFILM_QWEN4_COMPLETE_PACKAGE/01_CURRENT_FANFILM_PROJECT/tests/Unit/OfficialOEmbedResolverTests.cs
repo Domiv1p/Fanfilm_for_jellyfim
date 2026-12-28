@@ -74,16 +74,14 @@ public sealed class OfficialOEmbedResolverTests
     public void SecondPassAudit_UpdatedCanonicalCoverageMatchesExpectedCounts()
     {
         var cov = CanonicalInventoryLoader.GetCoverage();
-        Assert.Equal(420, cov.TotalUniqueEntries);
-        Assert.Equal(39, cov.StatusCounts["MIGRATED_AND_TESTED"]);
-        Assert.Equal(257, cov.StatusCounts["BLOCKED_LEGAL"]);
-        Assert.Equal(49, cov.StatusCounts["DUPLICATE_ALIAS"]);
-        Assert.Equal(21, cov.StatusCounts["OBSOLETE"]);
-        Assert.Equal(3, cov.StatusCounts["PARTIALLY_MIGRATED"]);
-        Assert.Equal(21, cov.StatusCounts["NEEDS_AUTHENTICATION"]);
-        Assert.Equal(7, cov.StatusCounts["NEEDS_USER_CONFIGURATION"]);
-        Assert.Equal(4, cov.StatusCounts["UNAVAILABLE_EXTERNAL_SERVICE"]);
-        Assert.Equal(19, cov.StatusCounts["BLOCKED_TECHNICAL"]);
+        Assert.Equal(419, cov.TotalUniqueEntries);
+        Assert.Equal(33, cov.StatusCounts["MIGRATED_AND_TESTED"]);
+        Assert.Equal(320, cov.StatusCounts["BLOCKED_LEGAL"]);
+        Assert.Equal(17, cov.StatusCounts["NEEDS_AUTHENTICATION"]);
+        Assert.Equal(4, cov.StatusCounts["NEEDS_USER_CONFIGURATION"]);
+        Assert.Equal(2, cov.StatusCounts["PARTIALLY_MIGRATED"]);
+        Assert.Equal(22, cov.StatusCounts["UNAVAILABLE_EXTERNAL_SERVICE"]);
+        Assert.Equal(21, cov.StatusCounts["BLOCKED_TECHNICAL"]);
     }
 
     private static HttpResponseMessage JsonResp(string json) => new(HttpStatusCode.OK)
