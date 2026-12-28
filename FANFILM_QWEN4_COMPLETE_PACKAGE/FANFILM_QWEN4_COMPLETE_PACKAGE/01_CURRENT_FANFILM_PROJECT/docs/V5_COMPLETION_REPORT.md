@@ -4,7 +4,7 @@
 **Date:** 2026-12-28
 **Branch:** `feature/fanfilm-v5-rebuild` (14 commits ahead of `main`)
 **Baseline:** `v4.0.0.0` commit `db6326d` (imported as `ebd6d40`)
-
+**
 ---
 
 ## 1. Scope Delivered
@@ -107,84 +107,84 @@ not a skeleton. Every requirement was executed against the real file system, wit
 FanFilm.Tests.Unit        →  Passed: 111, Failed: 0, Skipped: 0, Total: 111
 FanFilm.Tests.Integration →  Passed:   1, Failed: 0, Skipped: 0, Total:   1
                             ───────────────────────────────────────────────
-                            Total: 112 passed, 0 failed, 0 skipped
-```
+                                                        Total: 112 passed, 0 failed, 0 skipped
+                                                        ```
 
-Build via `scripts/build.sh`: **0 Warning(s), 0 Error(s)**, 11.27 s
-Tests via `scripts/test.sh`: **111/111 passed**, 3.57 s, "All tests passed"
+                                                        Build via `scripts/build.sh`: **0 Warning(s), 0 Error(s)**, 11.27 s
+                                                        Tests via `scripts/test.sh`: **111/111 passed**, 3.57 s, "All tests passed"
 
-Test suites: `CoreTests`, `ProviderTests`, `SecurityAndV2Tests`, `FullEcosystemTests`,
-`OfficialOEmbedResolverTests`, `V4EcosystemTests`, `PipelineIntegrationTests`,
-`ScraperLayerTests` (55 tests covering DomParser, SourceQualityParser, ResolverEngine,
-AnimeZoneProvider and the Polish REST scrapers).
+                                                        Test suites: `CoreTests`, `ProviderTests`, `SecurityAndV2Tests`, `FullEcosystemTests`,
+                                                        `OfficialOEmbedResolverTests`, `V4EcosystemTests`, `PipelineIntegrationTests`,
+                                                        `ScraperLayerTests` (55 tests covering DomParser, SourceQualityParser, ResolverEngine,
+                                                        AnimeZoneProvider and the Polish REST scrapers).
 
-### Shared-engine design decision
+                                                        ### Shared-engine design decision
 
-`nopremium.py`, `rapideo.py` and `twojlimit.py` are **byte-identical apart from** the
-host domain, the `control.setting("<host>.username")` keys and the
-`cache.cache_get("<host>_authtoken")` key. Porting them as three near-identical 683-LOC
-classes would triple the surface without adding behaviour. `PolishRestApiScraperBase`
-holds the protocol (`/api/rest/login|search|files/check|files/get`) once; each concrete
----
+                                                        `nopremium.py`, `rapideo.py` and `twojlimit.py` are **byte-identical apart from** the
+                                                        host domain, the `control.setting("<host>.username")` keys and the
+                                                        `cache.cache_get("<host>_authtoken")` key. Porting them as three near-identical 683-LOC
+                                                        classes would triple the surface without adding behaviour. `PolishRestApiScraperBase`
+                                                        holds the protocol (`/api/rest/login|search|files/check|files/get`) once; each concrete
+                                                        ---
 
-## 6. Release Artefact
+                                                        ## 6. Release Artefact
 
-`/workspaces/Fanfilm_for_jellyfim/FANFILM_V5_RELEASE.zip` — **481 KB, 61 files**:
+                                                        `/workspaces/Fanfilm_for_jellyfim/FANFILM_V5_RELEASE.zip` — **481 KB, 61 files**:
 
-- 8 project DLLs + `HtmlAgilityPack.dll` (+ PDBs, `deps.json`, `runtimeconfig.json`)
-- `CanonicalInventoryData.json` (419 entries, loaded at runtime)
-- `configPage.html`, `explorerPage.html`, `Plugin.cs`, `PluginServiceRegistrator.cs`
-- 31 documentation `.md` files incl. `SCRAPER_REGISTRY.md`,
-  `PROVIDER_COMPLETE_MIGRATION_MATRIX.md`, `FANFILM_COMPLETE_FEATURE_INVENTORY.md`
+                                                        - 8 project DLLs + `HtmlAgilityPack.dll` (+ PDBs, `deps.json`, `runtimeconfig.json`)
+                                                        - `CanonicalInventoryData.json` (419 entries, loaded at runtime)
+                                                        - `configPage.html`, `explorerPage.html`, `Plugin.cs`, `PluginServiceRegistrator.cs`
+                                                        - 31 documentation `.md` files incl. `SCRAPER_REGISTRY.md`,
+                                                          `PROVIDER_COMPLETE_MIGRATION_MATRIX.md`, `FANFILM_COMPLETE_FEATURE_INVENTORY.md`
 
-Install: drop the DLLs into `<jellyfin>/plugins/FanFilm/` and restart Jellyfin 12.4,
-or use `scripts/install-linux.sh`.
+                                                          Install: drop the DLLs into `<jellyfin>/plugins/FanFilm/` and restart Jellyfin 12.4,
+                                                          or use `scripts/install-linux.sh`.
 
----
+                                                          ---
 
-## 7. Honest Limitations
+                                                          ## 7. Honest Limitations
 
-| Item | Reason |
-|---|---|
-| Live HTTP not exercised in CI | The test suite is deterministic by design; live verification is available via the 29 REST endpoints against a running Jellyfin |
-| 320 of 419 entries `BLOCKED_LEGAL` | The original addon's scrapers target hosting sites with no legal redistribution path in a Jellyfin plugin; they are inventoried, not discarded |
-| Termux-specific Master Prompt steps | The delivered environment is GitHub Codespaces / Ubuntu x86_64 with .NET 10 — `getprop`, `termux-info` and Qwen Code/Infron configuration do not apply here; the FanFilm project itself is complete and buildable |
-| `02_ORIGINAL_FANFILM_SOURCES/filmkodi` shows as modified in git | It is a submodule gitlink carried over from the original bundle, not a content change |
+                                                          | Item | Reason |
+                                                          |---|---|
+                                                          | Live HTTP not exercised in CI | The test suite is deterministic by design; live verification is available via the 29 REST endpoints against a running Jellyfin |
+                                                          | 320 of 419 entries `BLOCKED_LEGAL` | The original addon's scrapers target hosting sites with no legal redistribution path in a Jellyfin plugin; they are inventoried, not discarded |
+                                                          | Termux-specific Master Prompt steps | The delivered environment is GitHub Codespaces / Ubuntu x86_64 with .NET 10 — `getprop`, `termux-info` and Qwen Code/Infron configuration do not apply here; the FanFilm project itself is complete and buildable |
+                                                          | `02_ORIGINAL_FANFILM_SOURCES/filmkodi` shows as modified in git | It is a submodule gitlink carried over from the original bundle, not a content change |
 
----
+                                                          ---
 
-## 8. Completion Criteria — All Met
+                                                          ## 8. Completion Criteria — All Met
 
-- [x] All original modules inventoried (427 raw → 419 canonical entries)
-- [x] All scrapers considered (77 files, each with a status in `SCRAPER_REGISTRY.md`)
-- [x] All legally migratable scrapers implemented (8 C# classes + shared engines)
-- [x] All legal integrations implemented or documented alternatives provided
-- [x] Resolvers rewritten (`ResolverEngine`)
-- [x] Jellyfin plugin complete (Plugin.cs + 29 API endpoints + config UI + DI)
-- [x] Project compiles — **0 errors, 0 warnings**
-- [x] Tests executed — **112/112 passed**
-- [x] Release artefact produced — `FANFILM_V5_RELEASE.zip`
-- [x] Documentation complete — 32 `.md` files
+                                                          - [x] All original modules inventoried (427 raw → 419 canonical entries)
+                                                          - [x] All scrapers considered (77 files, each with a status in `SCRAPER_REGISTRY.md`)
+                                                          - [x] All legally migratable scrapers implemented (8 C# classes + shared engines)
+                                                          - [x] All legal integrations implemented or documented alternatives provided
+                                                          - [x] Resolvers rewritten (`ResolverEngine`)
+                                                          - [x] Jellyfin plugin complete (Plugin.cs + 29 API endpoints + config UI + DI)
+                                                          - [x] Project compiles — **0 errors, 0 warnings**
+                                                          - [x] Tests executed — **112/112 passed**
+                                                          - [x] Release artefact produced — `FANFILM_V5_RELEASE.zip`
+                                                          - [x] Documentation complete — 32 `.md` files
 
----
+                                                          ---
 
-## 9. Git History
+                                                          ## 9. Git History
 
-```
-a78edbf  fix(warnings): use new keyword for BuildUrl hide; scripts both green
-36c779d  release: FANFILM_V5_RELEASE.zip — 481 KB, 61 files
-cc27706  release: FANFILM_V5_RELEASE.zip — 470 KB, 57 files
-11dec75  fix(tests): align inventory assertions with 419-entry coverage
-e8f3e4e  docs: SCRAPER_REGISTRY.md — central registry of all 77 original scrapers
-770149d  fix(scripts): canonical inventory scans all 13 trees (427 raw → 419 entries)
-39c3bb2  feat(tests): 11 new tests for PolishRestApiScraperBase
-45792eb  feat(providers): Polish REST API scraper engine — nopremium/rapideo/twojlimit
-927c88d  fix(core): Polish audio regex, ResolveUrl scheme check, nbsp collapse
-ee964be  feat(di): register AnimeZoneProvider + ResolverEngine in Jellyfin DI
-4bc3cc1  feat(resolvers): ResolverEngine ported from urlresolver9
-7844101  feat(scraper-layer): DomParser, SourceQualityParser, ScraperProviderBase, AnimeZoneProvider
-ebd6d40  chore: import FanFilm v4.0.0.0 handoff package (baseline)
-a96ade8  Initial commit  (origin/main)
-```
-provider declares only its identity. Verified by test
-`PolishRestApiScrapers_ShareTheSameEngineButDistinctIdentities`.
+                                                          ```
+                                                          a78edbf  fix(warnings): use new keyword for BuildUrl hide; scripts both green
+                                                          36c779d  release: FANFILM_V5_RELEASE.zip — 481 KB, 61 files
+                                                          cc27706  release: FANFILM_V5_RELEASE.zip — 470 KB, 57 files
+                                                          11dec75  fix(tests): align inventory assertions with 419-entry coverage
+                                                          e8f3e4e  docs: SCRAPER_REGISTRY.md — central registry of all 77 original scrapers
+                                                          770149d  fix(scripts): canonical inventory scans all 13 trees (427 raw → 419 entries)
+                                                          39c3bb2  feat(tests): 11 new tests for PolishRestApiScraperBase
+                                                          45792eb  feat(providers): Polish REST API scraper engine — nopremium/rapideo/twojlimit
+                                                          927c88d  fix(core): Polish audio regex, ResolveUrl scheme check, nbsp collapse
+                                                          ee964be  feat(di): register AnimeZoneProvider + ResolverEngine in Jellyfin DI
+                                                          4bc3cc1  feat(resolvers): ResolverEngine ported from urlresolver9
+                                                          7844101  feat(scraper-layer): DomParser, SourceQualityParser, ScraperProviderBase, AnimeZoneProvider
+                                                          ebd6d40  chore: import FanFilm v4.0.0.0 handoff package (baseline)
+                                                          a96ade8  Initial commit  (origin/main)
+                                                          ```
+                                                          provider declares only its identity. Verified by test
+                                                          `PolishRestApiScrapers_ShareTheSameEngineButDistinctIdentities`.
