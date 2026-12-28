@@ -196,7 +196,7 @@ public sealed class ScraperLayerTests
     }
 
     [Fact]
-    public void AnimeZone_DisabledBySettings_ReturnsNoSources()
+    public async Task AnimeZone_DisabledBySettings_ReturnsNoSources()
     {
         var provider = new AnimeZoneProvider(
             Settings(() => new FanFilmSettings { EnableLegacyScrapers = false }),
@@ -205,7 +205,7 @@ public sealed class ScraperLayerTests
 
         Assert.False(provider.IsEnabled());
 
-        var sources = provider.SearchAsync(new SourceSearchRequest("Naruto", MediaType.Series)).GetAwaiter().GetResult();
+        var sources = await provider.SearchAsync(new SourceSearchRequest("Naruto", MediaType.Series));
         Assert.Empty(sources);
     }
 
@@ -278,14 +278,14 @@ public sealed class ScraperLayerTests
     }
 
     [Fact]
-    public void ResolverEngine_DisabledSettings_ReportDisabled()
+    public async Task ResolverEngine_DisabledSettings_ReportDisabled()
     {
         var engine = new ResolverEngine(
             new HttpClient(),
             Settings(() => new FanFilmSettings { EnableResolverEngine = false }),
             NullLogger<ResolverEngine>.Instance);
 
-        var outcome = engine.ResolveAsync("https://vimeo.com/76979871").GetAwaiter().GetResult();
+        var outcome = await engine.ResolveAsync("https://vimeo.com/76979871");
 
         Assert.False(outcome.Resolved);
         Assert.Contains("disabled", outcome.Message, StringComparison.OrdinalIgnoreCase);
