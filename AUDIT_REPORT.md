@@ -146,3 +146,22 @@ The core product is verified end-to-end: clean build, green test suite, correct 
 | SHA256SUMS | Full re-hash of 2,218 entries → 579 verifiable, 11 drift, 1,638 missing (filmkodi) |
 | Dead code | `grep -rn` for each class across `src/` and `tests/` → zero external refs |
 | Git history | `git log --oneline`, `git rev-list --count`, bundle inspection |
+---
+
+## 7. V5.1 Addendum — Disposition of Audit Findings (2026-12-28)
+
+All seven discrepancies from §3 were resolved on `feature/fanfilm-v5.1-cleanup`:
+
+| # | Finding | Disposition |
+|---|---|---|
+| 3.1 | Dead code (metadata/image providers + `CacheCleanupTask` never registered) | **FIXED** — all four registered in `PluginServiceRegistrator`; proven by `PluginServiceRegistratorTests` (5 tests). FF-17/FF-18 upgraded to `IMPLEMENTED` in `FEATURE_PARITY_MATRIX.md`. |
+| 3.2 | Orphaned `filmkodi` gitlink | **FIXED** — content recovered from the verified source archive (commit `0162cde` of `mrknow/filmkodi` confirmed inside the embedded clone), flattened to 1613 tracked files, `.gitmodules` added. |
+| 3.3 | 95 MB redundant zips | **ACCEPTED** — retained per "no deletions" rule; documented here. Candidate for git-lfs in a future pass. |
+| 3.4 | Stale docs counts | **FIXED** — `REST_API_REFERENCE.md` (419), `PROJECT_STATUS.md` (v5.1 identity), `FANFILM_COMPLETE_FEATURE_INVENTORY.md` (verified), `V5_COMPLETION_REPORT.md` §5/§6 (485 KB / 62 entries / 33 md / 16 commits / 112 tests). |
+| 3.5 | Version branding mismatch (4.0.0.0) | **FIXED** — all assemblies + endpoints now report `5.1.0` / `5.1.0.0`. |
+| 3.6 | `SHA256SUMS.txt` drift | **FIXED** — regenerated from the actual tree: 2703 entries, all verified, self-reference excluded. |
+| 3.7 | Root README stub | **FIXED** — expanded with quick start, layout table, and pointers. |
+
+**V5.1 verification added:** live runtime smoke (network up) — 8/8 checks passed (TVMaze live search, AniList trending, Internet Archive browse, catalog categories, unified search, public-domain catalog, 8-provider registry, cache stats). Release artifact `FanFilm.Jellyfin.Plugin-5.1.0.zip` built, hashed, and recorded.
+
+**Updated verdict: 🟢 GREEN — ship it.** 117/117 tests, 0 warnings, 0 errors, all audit findings dispositioned.

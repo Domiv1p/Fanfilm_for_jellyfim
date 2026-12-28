@@ -8,8 +8,8 @@ Authorization: MediaBrowser Client="MyClient", Device="Dev", DeviceId="dev-1", V
 | Method | Route | Auth | Description |
 |---|---|---|---|
 | `GET` | `/FanFilm/Status` | Anonymous | Plugin version, active/registered counts, redacted config, canonical summary |
-| `GET` | `/FanFilm/Coverage` | Anonymous | Live 420-entry canonical status & category breakdown |
-| `GET` | `/FanFilm/Inventory` | Required | Filterable list of all 420 canonical entries (`?status=&category=`) |
+| `GET` | `/FanFilm/Coverage` | Anonymous | Live 419-entry canonical status & category breakdown |
+| `GET` | `/FanFilm/Inventory` | Required | Filterable list of all 419 canonical entries (`?status=&category=`) |
 | `GET` | `/FanFilm/Categories` | Required | Movie & TV catalog categories (`?mediaType=Movie\|Series`) |
 | `GET` | `/FanFilm/Catalog/{categoryId}` | Required | `public_domain`, `airing_today`, `trending`, `popular`, `top_rated`, `now_playing`, `upcoming`, `demo` |
 | `GET` | `/FanFilm/Search` | Required | Unified search (`?query=&mediaType=&year=&page=&recordHistory=true`) |
