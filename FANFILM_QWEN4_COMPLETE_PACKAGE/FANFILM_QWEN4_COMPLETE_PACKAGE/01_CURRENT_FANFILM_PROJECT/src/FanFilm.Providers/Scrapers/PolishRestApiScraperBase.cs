@@ -47,7 +47,7 @@ public abstract class PolishRestApiScraperBase : ScraperProviderBase
     protected override HttpClient HttpClient { get; }
 
     /// <summary>Builds a <c>https://&lt;ApiHost&gt;&lt;path&gt;</c> endpoint URL.</summary>
-    protected string BuildUrl(string path) => $"https://{ApiHost}{path}";
+    protected new string BuildUrl(string path) => $"https://{ApiHost}{path}";
 
     /// <summary>Port of <c>login()</c>: reuses a cached authtoken, otherwise posts credentials.</summary>
     protected async Task<string?> EnsureAuthTokenAsync(CancellationToken ct)
