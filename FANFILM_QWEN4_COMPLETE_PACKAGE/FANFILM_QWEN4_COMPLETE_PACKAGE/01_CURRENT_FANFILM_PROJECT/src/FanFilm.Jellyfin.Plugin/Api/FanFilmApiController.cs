@@ -67,7 +67,7 @@ public sealed class FanFilmApiController : ControllerBase
         return Ok(new
         {
             Plugin = "FanFilm for Jellyfin",
-            Version = "4.0.0",
+            Version = "5.1.0",
             ActiveProviders = _providers.GetActiveProviders().Count(p => p.IsEnabled()),
             RegisteredProviders = _providers.GetActiveProviders().Count,
             CanonicalInventoryCount = coverage.TotalUniqueEntries,
@@ -128,7 +128,7 @@ public sealed class FanFilmApiController : ControllerBase
         var health = await CheckAllProviderHealthAsync(ct).ConfigureAwait(false);
         return Ok(new
         {
-            Version = "2.0.0",
+            Version = "5.1.0",
             TimestampUtc = DateTimeOffset.UtcNow,
             ValidationErrors = settings.Validate(),
             Cache = _cache.GetStats(),
