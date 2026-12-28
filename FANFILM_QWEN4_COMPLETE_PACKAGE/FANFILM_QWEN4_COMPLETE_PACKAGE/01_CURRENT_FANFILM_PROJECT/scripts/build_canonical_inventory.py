@@ -15,6 +15,68 @@ from datetime import datetime, timezone
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
+# In the delivered package the original sources live one level up, next to
+# 01_CURRENT_FANFILM_PROJECT/, inside 02_ORIGINAL_FANFILM_SOURCES/. Every SCAN_TARGETS
+# path is written against the historical "original-fanfilm/" root, so map that
+# prefix onto whichever location actually exists on disk instead of rewriting
+# 13 target tuples. Candidate roots are tried in order.
+ORIGINAL_ROOT_CANDIDATES = [
+    os.path.join(ROOT, "original-fanfilm"),
+    os.path.join(ROOT, "..", "02_ORIGINAL_FANFILM_SOURCES"),
+]
+
+
+def _resolve_original_root() -> str:
+    """Return the first existing original-sources root, or the first candidate."""
+    for candidate in ORIGINAL_ROOT_CANDIDATES:
+        absolute = os.path.abspath(candidate)
+        if os.path.isdir(absolute):
+            return absolute
+
+    return os.path.abspath(ORIGINAL_ROOT_CANDIDATES[0])
+
+
+ORIGINAL_ROOT = _resolve_original_root()
+
+# Directory-name aliases: the historical layout wrapped the 2023 addon in a
+# "fanfilm-latest/" folder, whereas the delivered package exposes it directly
+# as "repository.fanfilm/". Applied to the stripped relative path.
+DIRECTORY_ALIASES = {
+    "fanfilm-latest/": "repository.fanfilm/",
+    "script.module.ptw-2023.13.01.0/": "script.module.ptw/script.module.ptw-2023.13.01.0/",
+}
+
+
+def _resolve_scan_dir(rel_dir: str) -> str:
+    """Resolve a SCAN_TARGETS relative path against the on-disk original sources."""
+    relative = rel_dir[len("original-fanfilm/"):] if rel_dir.startswith("original-fanfilm/") else rel_dir
+
+    # Try the plain (already-stripped) path first.
+    plain = os.path.join(ORIGINAL_ROOT, relative)
+    if os.path.isdir(plain):
+        return plain
+
+    # The delivered package nests the 2023 addon differently from the historical
+    # layout. Rather than chaining substring replacements (error-prone), build the
+    # two known on-disk locations explicitly and pick whichever exists.
+    candidates = [
+        # repository.fanfilm/plugin.video.fanfilm-2023.13.01.0/… (2023 addon)
+        os.path.join(ORIGINAL_ROOT, "repository.fanfilm", relative.split("/", 1)[-1] if "/" in relative else relative),
+        # script.module.ptw/script.module.ptw-2023.13.01.0/… (ptw library)
+        os.path.join(ORIGINAL_ROOT, "script.module.ptw", "script.module.ptw-2023.13.01.0",
+                     relative.split("script.module.ptw-2023.13.01.0/", 1)[-1]
+                     if "script.module.ptw-2023.13.01.0/" in relative else relative),
+        # filmkodi/… (legacy 2017 trees — already correct after prefix strip)
+        plain,
+    ]
+
+    for candidate in candidates:
+        if os.path.isdir(candidate):
+            return candidate
+
+    # Fall back to the historical layout (keeps the original repo working).
+    return os.path.join(ROOT, rel_dir)
+
 SCAN_TARGETS = [
     ("fanfilm-2023-pl", "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/sources/pl", "source-pl", "pl"),
     ("fanfilm-2023-en", "original-fanfilm/fanfilm-latest/plugin.video.fanfilm-2023.13.01.0/resources/lib/sources/en", "source-en", "en"),
@@ -143,7 +205,7 @@ def main():
     raw_file_count = 0
 
     for tree_id, rel_dir, category, lang in SCAN_TARGETS:
-        full_dir = os.path.join(ROOT, rel_dir)
+        full_dir = _resolve_scan_dir(rel_dir)
         if not os.path.isdir(full_dir):
             continue
         for fn in sorted(os.listdir(full_dir)):

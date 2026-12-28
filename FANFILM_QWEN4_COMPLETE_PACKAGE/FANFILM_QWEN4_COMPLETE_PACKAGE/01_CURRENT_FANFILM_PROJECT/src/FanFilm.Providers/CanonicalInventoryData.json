@@ -192,10 +192,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Legacy 2017 NHL.com unofficial endpoint."
   },
   {
     "id": "phstreams",
@@ -211,10 +211,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Defunct 2017 third-party Kodi playlist indexer."
   },
   {
     "id": "__generic_host__",
@@ -233,7 +233,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "alltubefilmy",
@@ -252,7 +252,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "alltubeseriale",
@@ -271,7 +271,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "animeodcinki",
@@ -290,7 +290,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "bajkionline",
@@ -309,7 +309,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "bajkipopolsku",
@@ -328,7 +328,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cdaxfilmy",
@@ -347,7 +347,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cdaxseriale",
@@ -366,7 +366,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "efilmy",
@@ -385,7 +385,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "efilmyseriale",
@@ -404,7 +404,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "filmydokumentalne",
@@ -423,7 +423,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "freediscpl",
@@ -442,7 +442,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "kreskowkazone",
@@ -461,7 +461,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "testyonline",
@@ -480,7 +480,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "tvnplayer",
@@ -496,10 +496,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": true,
-    "migrationStatus": "NEEDS_AUTHENTICATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Official Polish broadcaster (Player.pl); requires official account/app, legacy 2016 scraper defunct."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "tvppl",
@@ -515,10 +515,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "NEEDS_USER_CONFIGURATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Official Polish broadcaster (TVP VOD); use official web/app or permitted HLS streams."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "tvpstream",
@@ -534,10 +534,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": true,
-    "migrationStatus": "NEEDS_USER_CONFIGURATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Official Polish broadcaster (TVP Stream); use official stream URLs via CustomFeedSourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "tvseriesonlinepl",
@@ -556,7 +556,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "vodpl",
@@ -575,7 +575,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "wrzuta",
@@ -594,7 +594,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "wykop",
@@ -613,7 +613,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "xppod",
@@ -632,7 +632,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "zalukaj",
@@ -651,7 +651,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "zalukajseriale",
@@ -670,7 +670,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "internet_archive",
@@ -732,25 +732,6 @@
     "jellyfinTarget": "FanFilm.Metadata.AniListClient",
     "tests": "IntegrationTests.AniListClientTests",
     "reason": "Keyless public GraphQL anime search, trending, popular & details."
-  },
-  {
-    "id": "apis",
-    "name": "apis",
-    "category": "ptw-library",
-    "language": "multi",
-    "originalFiles": [
-      "original-fanfilm/fanfilm-latest/script.module.ptw-2023.13.01.0/lib/ptw/libraries/apis.py"
-    ],
-    "capabilities": [
-      "module"
-    ],
-    "domains": [],
-    "baseLink": null,
-    "requiresAuthOrKey": false,
-    "migrationStatus": "BLOCKED_LEGAL",
-    "jellyfinTarget": "None (intentionally excluded)",
-    "tests": "N/A",
-    "reason": "Replaced by user-supplied API keys in FanFilmSettings (never embedded)."
   },
   {
     "id": "bookmarks",
@@ -826,7 +807,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "CAPTCHA bypass/handling; excluded."
   },
   {
     "id": "cfdecoder",
@@ -845,7 +826,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Anti-bot challenge bypass; excluded."
   },
   {
     "id": "changelog",
@@ -959,7 +940,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Anti-bot/Cloudflare challenge bypass; excluded."
   },
   {
     "id": "control",
@@ -1013,10 +994,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": true,
-    "migrationStatus": "MIGRATED_AND_TESTED",
-    "jellyfinTarget": "FanFilm.Core.Services.MediaHostClassifier",
-    "tests": "V4EcosystemTests.MediaHostClassifier_*",
-    "reason": "Lawful URL classification (direct media, HLS, official oEmbed, Internet Archive) migrated."
+    "migrationStatus": "BLOCKED_TECHNICAL",
+    "jellyfinTarget": "Replaced/superseded by native Jellyfin / .NET 10 BCL",
+    "tests": "N/A",
+    "reason": "Kodi-specific or superseded PTW helper module (directstream.py)."
   },
   {
     "id": "dom_parser",
@@ -1127,10 +1108,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "MIGRATED_AND_TESTED",
-    "jellyfinTarget": "FanFilm.Core.Services.ReleaseInfoParser",
-    "tests": "V4EcosystemTests.ReleaseInfoParser_*",
-    "reason": "Lawful release-name metadata parser (resolution, codecs, HDR, Polish audio tags) migrated."
+    "migrationStatus": "BLOCKED_TECHNICAL",
+    "jellyfinTarget": "Replaced/superseded by native Jellyfin / .NET 10 BCL",
+    "tests": "N/A",
+    "reason": "Kodi-specific or superseded PTW helper module (get_source_info.py)."
   },
   {
     "id": "gui_utils",
@@ -1168,7 +1149,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "JS obfuscation unpacker; excluded."
   },
   {
     "id": "jsunpack",
@@ -1187,7 +1168,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "JS obfuscation unpacker for unauthorized hosters; excluded."
   },
   {
     "id": "keepalive",
@@ -1663,7 +1644,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "JS obfuscation unpacker; excluded."
   },
   {
     "id": "unwise",
@@ -1682,7 +1663,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None (intentionally excluded)",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "JS obfuscation unpacker; excluded."
   },
   {
     "id": "utils",
@@ -1815,7 +1796,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:allmyvideos",
@@ -1834,7 +1815,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:allvid",
@@ -1853,7 +1834,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:bestreams",
@@ -1872,7 +1853,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:clicknupload",
@@ -1891,7 +1872,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:cloudmailru",
@@ -1910,7 +1891,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:cloudtime",
@@ -1929,7 +1910,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:cloudyvideos",
@@ -1948,7 +1929,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:cloudzilla",
@@ -1967,7 +1948,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:daclips",
@@ -1986,7 +1967,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:dailymotion",
@@ -2002,10 +1983,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "MIGRATED_AND_TESTED",
-    "jellyfinTarget": "FanFilm.Metadata.OfficialOEmbedResolver",
-    "tests": "OfficialOEmbedResolverTests",
-    "reason": "Official public keyless Dailymotion oEmbed API implemented (no scraping)."
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
+    "tests": "N/A",
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:datemule",
@@ -2024,7 +2005,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:divxpress",
@@ -2043,7 +2024,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:exashare",
@@ -2062,7 +2043,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:fastvideo",
@@ -2081,7 +2062,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:filehoot",
@@ -2100,7 +2081,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:filenuke",
@@ -2119,7 +2100,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:filepup",
@@ -2138,7 +2119,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:filmon",
@@ -2157,7 +2138,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:googledocs",
@@ -2173,10 +2154,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "NEEDS_AUTHENTICATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Requires official Google Drive OAuth API credentials (user-owned files)."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:googlephotos",
@@ -2192,10 +2173,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "NEEDS_AUTHENTICATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Requires official Google Photos Library OAuth API credentials."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:googlepicasa",
@@ -2211,10 +2192,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:googleplus",
@@ -2230,10 +2211,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:gorillavid",
@@ -2252,7 +2233,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:grifthost",
@@ -2271,7 +2252,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:hdcast",
@@ -2290,7 +2271,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:hugefiles",
@@ -2309,7 +2290,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:ipithos",
@@ -2328,7 +2309,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:ishared",
@@ -2347,7 +2328,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:kingfiles",
@@ -2366,7 +2347,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:letwatch",
@@ -2385,7 +2366,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:mailru",
@@ -2404,7 +2385,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:mightyupload",
@@ -2423,7 +2404,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:movdivx",
@@ -2442,7 +2423,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:movpod",
@@ -2461,7 +2442,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:movshare",
@@ -2480,7 +2461,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:mrfile",
@@ -2499,7 +2480,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:mybeststream",
@@ -2518,7 +2499,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:nosvideo",
@@ -2537,7 +2518,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:novamov",
@@ -2556,7 +2537,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:nowvideo",
@@ -2575,7 +2556,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:okru",
@@ -2594,7 +2575,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:openload",
@@ -2613,7 +2594,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:p2pcast",
@@ -2632,7 +2613,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:premiumize",
@@ -2670,7 +2651,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:promptfile",
@@ -2689,7 +2670,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:putstream",
@@ -2708,7 +2689,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:realdebrid",
@@ -2746,7 +2727,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:regex",
@@ -2765,7 +2746,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:sawlive",
@@ -2784,7 +2765,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:sharerepo",
@@ -2803,7 +2784,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:skyvids",
@@ -2822,7 +2803,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:speedvideo",
@@ -2841,7 +2822,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:stagevu",
@@ -2860,7 +2841,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:streamcloud",
@@ -2879,7 +2860,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:streamin",
@@ -2898,7 +2879,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:thefile",
@@ -2917,7 +2898,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:thevideo",
@@ -2936,7 +2917,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:turbovideos",
@@ -2955,7 +2936,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:tusfiles",
@@ -2974,7 +2955,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:up2stream",
@@ -2993,7 +2974,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:uploadc",
@@ -3012,7 +2993,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:uploadrocket",
@@ -3031,7 +3012,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:uptobox",
@@ -3050,7 +3031,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:v_vids",
@@ -3069,7 +3050,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vaughnlive",
@@ -3088,7 +3069,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:veehd",
@@ -3107,7 +3088,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:veetle",
@@ -3126,7 +3107,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vidag",
@@ -3145,7 +3126,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vidbull",
@@ -3164,7 +3145,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:videomega",
@@ -3183,7 +3164,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:videopremium",
@@ -3202,7 +3183,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:videoweed",
@@ -3221,7 +3202,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vidlockers",
@@ -3240,7 +3221,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vidspot",
@@ -3259,7 +3240,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vidto",
@@ -3278,7 +3259,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vidzi",
@@ -3297,7 +3278,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vimeo",
@@ -3313,10 +3294,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "MIGRATED_AND_TESTED",
-    "jellyfinTarget": "FanFilm.Metadata.OfficialOEmbedResolver",
-    "tests": "OfficialOEmbedResolverTests",
-    "reason": "Official public keyless Vimeo oEmbed API implemented (no scraping)."
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
+    "tests": "N/A",
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vk",
@@ -3335,7 +3316,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:vodlocker",
@@ -3354,7 +3335,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:watch1080p",
@@ -3373,7 +3354,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:xfileload",
@@ -3392,7 +3373,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:xvidstage",
@@ -3411,7 +3392,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:yadisk",
@@ -3430,7 +3411,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:youtube",
@@ -3468,7 +3449,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-fanfilm-2017:zstream",
@@ -3487,7 +3468,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:aliez",
@@ -3506,7 +3487,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:alldebrid",
@@ -3541,10 +3522,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:allmyvideos",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:allmyvideos."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:allvid",
@@ -3560,10 +3541,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:allvid",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:allvid."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:ani_stream",
@@ -3582,7 +3563,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:anyfiles",
@@ -3601,7 +3582,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:auengine",
@@ -3620,7 +3601,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:bestreams",
@@ -3636,10 +3617,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:bestreams",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:bestreams."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:blazefile",
@@ -3658,7 +3639,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:briskfile",
@@ -3677,7 +3658,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:castamp",
@@ -3696,7 +3677,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:cda",
@@ -3715,7 +3696,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:clicknupload",
@@ -3731,10 +3712,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:clicknupload",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:clicknupload."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:cloudmailru",
@@ -3750,10 +3731,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": true,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:cloudmailru",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:cloudmailru."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:cloudy",
@@ -3772,7 +3753,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:cloudzilla",
@@ -3788,10 +3769,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:cloudzilla",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:cloudzilla."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:crunchyroll",
@@ -3810,7 +3791,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:daclips",
@@ -3826,10 +3807,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:daclips",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:daclips."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:dailymotion",
@@ -3845,10 +3826,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "MIGRATED_AND_TESTED",
-    "jellyfinTarget": "FanFilm.Metadata.OfficialOEmbedResolver",
-    "tests": "OfficialOEmbedResolverTests",
-    "reason": "Official public keyless Dailymotion oEmbed API implemented (no scraping)."
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
+    "tests": "N/A",
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:divxstage",
@@ -3867,7 +3848,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:downace",
@@ -3886,7 +3867,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:ecostream",
@@ -3905,7 +3886,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:estream",
@@ -3924,7 +3905,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:exashare",
@@ -3940,10 +3921,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:exashare",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:exashare."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:facebook",
@@ -3962,7 +3943,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:fastplay",
@@ -3981,7 +3962,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:filehoot",
@@ -3997,10 +3978,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:filehoot",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:filehoot."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:filenuke",
@@ -4016,10 +3997,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:filenuke",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:filenuke."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:filepup",
@@ -4035,10 +4016,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:filepup",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:filepup."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:fileweed",
@@ -4057,7 +4038,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:filmshow",
@@ -4076,7 +4057,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:flashx",
@@ -4095,7 +4076,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:fx_gmu",
@@ -4114,7 +4095,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:googlevideo",
@@ -4130,10 +4111,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "NEEDS_USER_CONFIGURATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Direct authorized playback URLs handled via CustomFeedSourceProvider; no extraction bypass."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:gorillavid",
@@ -4149,10 +4130,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:gorillavid",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:gorillavid."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:greevid",
@@ -4171,7 +4152,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:grifthost",
@@ -4187,10 +4168,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:grifthost",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:grifthost."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:happystreams",
@@ -4209,7 +4190,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:hugefiles",
@@ -4225,10 +4206,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:hugefiles",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:hugefiles."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:idowatch",
@@ -4247,7 +4228,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:indavideo",
@@ -4266,7 +4247,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:ishared",
@@ -4282,10 +4263,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:ishared",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:ishared."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:jetload",
@@ -4304,7 +4285,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:kingfiles",
@@ -4320,10 +4301,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:kingfiles",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:kingfiles."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:letwatch",
@@ -4339,10 +4320,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:letwatch",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:letwatch."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:mailru",
@@ -4358,10 +4339,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:mailru",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:mailru."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:megadebrid",
@@ -4380,7 +4361,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:megamp4",
@@ -4399,7 +4380,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:mersalaayitten",
@@ -4418,7 +4399,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:mightyupload",
@@ -4434,10 +4415,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:mightyupload",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:mightyupload."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:movdivx",
@@ -4453,10 +4434,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:movdivx",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:movdivx."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:movpod",
@@ -4472,10 +4453,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:movpod",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:movpod."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:movshare",
@@ -4491,10 +4472,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:movshare",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:movshare."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:mp4engine",
@@ -4513,7 +4494,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:mp4stream",
@@ -4532,7 +4513,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:mp4upload",
@@ -4551,7 +4532,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:myvidstream",
@@ -4570,7 +4551,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:nosvideo",
@@ -4586,10 +4567,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:nosvideo",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:nosvideo."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:novamov",
@@ -4605,10 +4586,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:novamov",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:novamov."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:nowvideo",
@@ -4624,10 +4605,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:nowvideo",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:nowvideo."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:ok",
@@ -4646,7 +4627,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:ol_gmu",
@@ -4665,7 +4646,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:ol_gmu_ok",
@@ -4684,7 +4665,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:openload",
@@ -4700,10 +4681,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:openload",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:openload."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:play44_net",
@@ -4722,7 +4703,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:playedto",
@@ -4741,7 +4722,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:playhd",
@@ -4760,7 +4741,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:playu",
@@ -4779,7 +4760,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:playwire",
@@ -4798,7 +4779,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:powerwatch",
@@ -4817,7 +4798,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:premiumize_me",
@@ -4836,7 +4817,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:promptfile",
@@ -4852,10 +4833,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:promptfile",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:promptfile."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:purevid",
@@ -4874,7 +4855,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:putload",
@@ -4893,7 +4874,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:rapidvideo",
@@ -4912,7 +4893,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:rapidvideo1",
@@ -4931,7 +4912,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:raptu",
@@ -4950,7 +4931,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:realdebrid",
@@ -5007,7 +4988,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:shared2me",
@@ -5026,7 +5007,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:sharedsx",
@@ -5045,7 +5026,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:sharerepo",
@@ -5061,10 +5042,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:sharerepo",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:sharerepo."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:sharesix",
@@ -5083,7 +5064,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:simplydebrid",
@@ -5102,7 +5083,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:speedplay",
@@ -5121,7 +5102,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:speedvideo",
@@ -5137,10 +5118,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:speedvideo",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:speedvideo."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:stagevu",
@@ -5156,10 +5137,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:stagevu",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:stagevu."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:streamango",
@@ -5178,7 +5159,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:streamcloud",
@@ -5194,10 +5175,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:streamcloud",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:streamcloud."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:streamenet",
@@ -5216,7 +5197,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:streaminto",
@@ -5235,7 +5216,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:streamplay",
@@ -5254,7 +5235,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:teramixer",
@@ -5273,7 +5254,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:thevideo",
@@ -5289,10 +5270,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:thevideo",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:thevideo."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:thevideos",
@@ -5311,7 +5292,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:toltsd_fel",
@@ -5330,7 +5311,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:trollvid",
@@ -5349,7 +5330,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:trt",
@@ -5368,7 +5349,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:tudou",
@@ -5387,7 +5368,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:tunepk",
@@ -5406,7 +5387,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:tusfiles",
@@ -5422,10 +5403,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:tusfiles",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:tusfiles."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:twitch",
@@ -5441,10 +5422,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": true,
-    "migrationStatus": "NEEDS_AUTHENTICATION",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Official Twitch Helix API requires user Client ID + OAuth token."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:up2stream",
@@ -5460,10 +5441,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:up2stream",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:up2stream."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:uploadaf",
@@ -5482,7 +5463,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:uploadc",
@@ -5498,10 +5479,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:uploadc",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:uploadc."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:uploadx",
@@ -5520,7 +5501,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:uploadz",
@@ -5539,7 +5520,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:uptobox",
@@ -5555,10 +5536,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:uptobox",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:uptobox."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:userscloud",
@@ -5577,7 +5558,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:usersfiles",
@@ -5596,7 +5577,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:veehd",
@@ -5612,10 +5593,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": true,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:veehd",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:veehd."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:veoh",
@@ -5634,7 +5615,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidag",
@@ -5650,10 +5631,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vidag",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vidag."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidbull",
@@ -5669,10 +5650,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vidbull",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vidbull."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidcrazynet",
@@ -5691,7 +5672,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videobee",
@@ -5710,7 +5691,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videoboxer",
@@ -5729,7 +5710,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videocloud",
@@ -5748,7 +5729,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videohut",
@@ -5767,7 +5748,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videomega",
@@ -5783,10 +5764,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:videomega",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:videomega."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videoraj",
@@ -5805,7 +5786,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videorev",
@@ -5824,7 +5805,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videosky",
@@ -5843,7 +5824,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videott",
@@ -5862,7 +5843,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videoweed",
@@ -5878,10 +5859,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:videoweed",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:videoweed."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videowood",
@@ -5900,7 +5881,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:videozoo",
@@ -5919,7 +5900,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidfile",
@@ -5938,7 +5919,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidgg",
@@ -5957,7 +5938,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidio",
@@ -5976,7 +5957,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidlox",
@@ -5995,7 +5976,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidmad",
@@ -6014,7 +5995,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidme",
@@ -6033,7 +6014,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidspot",
@@ -6049,10 +6030,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vidspot",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vidspot."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidto",
@@ -6068,10 +6049,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vidto",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vidto."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidup_me",
@@ -6090,7 +6071,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidup_org",
@@ -6109,7 +6090,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vidzi",
@@ -6125,10 +6106,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vidzi",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vidzi."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vimeo",
@@ -6144,10 +6125,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "MIGRATED_AND_TESTED",
-    "jellyfinTarget": "FanFilm.Metadata.OfficialOEmbedResolver",
-    "tests": "OfficialOEmbedResolverTests",
-    "reason": "Official public keyless Vimeo oEmbed API implemented (no scraping)."
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
+    "tests": "N/A",
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vivosx",
@@ -6166,7 +6147,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vk",
@@ -6182,10 +6163,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vk",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vk."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vkpass",
@@ -6204,7 +6185,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vodlocker",
@@ -6220,10 +6201,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:vodlocker",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:vodlocker."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vodmine",
@@ -6242,7 +6223,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vshare",
@@ -6261,7 +6242,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:vshareeu",
@@ -6280,7 +6261,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:watchers",
@@ -6299,7 +6280,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:watchonline",
@@ -6318,7 +6299,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:watchpass",
@@ -6337,7 +6318,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:watchvideo",
@@ -6356,7 +6337,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:weshare",
@@ -6375,7 +6356,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:xvidstage",
@@ -6391,10 +6372,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:xvidstage",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:xvidstage."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:youlol",
@@ -6413,7 +6394,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:yourupload",
@@ -6432,7 +6413,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:youtube",
@@ -6467,10 +6448,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "PARTIALLY_MIGRATED",
-    "jellyfinTarget": "FanFilm.Metadata.OfficialOEmbedResolver + FanFilm.Metadata.TrailerService",
-    "tests": "OfficialOEmbedResolverTests",
-    "reason": "Lawful oEmbed/URL-normalization portion migrated; yt-dlp scraping excluded."
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
+    "tests": "N/A",
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:youwatch",
@@ -6489,7 +6470,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:zettahost",
@@ -6505,10 +6486,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:zettahost",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:zettahost."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:zevera",
@@ -6527,7 +6508,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9:zstream",
@@ -6543,10 +6524,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "DUPLICATE_ALIAS",
-    "jellyfinTarget": "Alias of resolver-fanfilm-2017:zstream",
+    "migrationStatus": "BLOCKED_LEGAL",
+    "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Duplicate resolver entry across repositories; canonical entry is resolver-fanfilm-2017:zstream."
+    "reason": "Third-party video hoster scraper/resolver relying on unauthorized page extraction or anti-bot bypass."
   },
   {
     "id": "resolver-urlresolver9-disabled:hugefiles",
@@ -6562,10 +6543,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already disabled in original urlresolver9 source."
   },
   {
     "id": "resolver-urlresolver9-disabled:primeshare",
@@ -6581,10 +6562,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already disabled in original urlresolver9 source."
   },
   {
     "id": "123movies",
@@ -6610,7 +6591,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "2embed",
@@ -6634,7 +6615,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "300mbfilms",
@@ -6659,7 +6640,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "anymovies",
@@ -6679,7 +6660,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "apimdb",
@@ -6703,7 +6684,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "bnwmovies",
@@ -6722,10 +6703,10 @@
     ],
     "baseLink": "https://bnwmovies.com",
     "requiresAuthOrKey": false,
-    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
+    "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Classic public-domain films are lawfully covered by InternetArchiveProvider (22,490+ feature films)."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cmovieshd",
@@ -6749,7 +6730,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "filepursuit",
@@ -6796,7 +6777,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "fsapi",
@@ -6820,7 +6801,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "furk",
@@ -6868,7 +6849,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "hdmovie8",
@@ -6892,7 +6873,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "imdbbox",
@@ -6914,7 +6895,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "iwaatch",
@@ -6936,7 +6917,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "library",
@@ -6982,7 +6963,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "myflixer",
@@ -7006,7 +6987,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "myvideolink",
@@ -7031,7 +7012,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "ororo",
@@ -7080,7 +7061,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "projectfree",
@@ -7104,7 +7085,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "putlockersnet",
@@ -7128,7 +7109,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "rapidmoviez",
@@ -7154,7 +7135,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "rlsbb",
@@ -7181,7 +7162,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "scenerls",
@@ -7206,7 +7187,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "streamlord",
@@ -7231,7 +7212,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "telepisodes",
@@ -7254,7 +7235,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "tunemovie",
@@ -7281,7 +7262,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "ultrahdindir",
@@ -7303,7 +7284,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Original scraper depends on Cloudflare/CAPTCHA/JS-obfuscation bypass (prohibited)."
   },
   {
     "id": "vidsrc",
@@ -7328,7 +7309,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "watchseriess",
@@ -7351,7 +7332,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "alltube",
@@ -7370,7 +7351,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "filister",
@@ -7389,7 +7370,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "filmyto",
@@ -7408,7 +7389,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "segos",
@@ -7428,7 +7409,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "serialeonline",
@@ -7447,7 +7428,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "szukajkatv",
@@ -7466,7 +7447,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cdaonline",
@@ -7482,10 +7463,10 @@
     "domains": [],
     "baseLink": "https://cdax.tv",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "directdl",
@@ -7501,10 +7482,10 @@
     "domains": [],
     "baseLink": "http://directdownload.tv",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "dizibox",
@@ -7520,10 +7501,10 @@
     "domains": [],
     "baseLink": "http://www.dizibox.com",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "dizigold",
@@ -7539,10 +7520,10 @@
     "domains": [],
     "baseLink": "http://www.dizigold.net",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "dizigoldv2",
@@ -7558,10 +7539,10 @@
     "domains": [],
     "baseLink": "http://www.dizigold.net",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "dizilab",
@@ -7577,10 +7558,10 @@
     "domains": [],
     "baseLink": "http://dizilab.com",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "dizimag",
@@ -7596,10 +7577,10 @@
     "domains": [],
     "baseLink": "http://dizimag.co",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "movienight",
@@ -7615,10 +7596,10 @@
     "domains": [],
     "baseLink": "http://movienight.ws",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "movietubev2",
@@ -7634,10 +7615,10 @@
     "domains": [],
     "baseLink": "http://www.movie-tube.co",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "oneclickwatch",
@@ -7653,10 +7634,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "serieswatch",
@@ -7672,10 +7653,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "wmonline",
@@ -7691,10 +7672,10 @@
     "domains": [],
     "baseLink": "http://watchmovies-online.la",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "zz_moviefarsiv2",
@@ -7710,10 +7691,10 @@
     "domains": [],
     "baseLink": null,
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "zz_moviestorm",
@@ -7729,10 +7710,10 @@
     "domains": [],
     "baseLink": "http://moviestorm.eu",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "zz_movietv10",
@@ -7748,10 +7729,10 @@
     "domains": [],
     "baseLink": "http://movietv.to",
     "requiresAuthOrKey": false,
-    "migrationStatus": "OBSOLETE",
+    "migrationStatus": "UNAVAILABLE_EXTERNAL_SERVICE",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "Already disabled in original source tree or service permanently shut down."
+    "reason": "Already marked disabled in original mrknow/filmkodi 2017 source."
   },
   {
     "id": "animezone",
@@ -7775,7 +7756,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cdahd",
@@ -7798,7 +7779,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cdapl",
@@ -7824,7 +7805,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "cdapremium",
@@ -7874,7 +7855,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "external",
@@ -7921,7 +7902,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "filmowo",
@@ -7946,7 +7927,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "filser",
@@ -7971,7 +7952,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "hdseans",
@@ -7996,7 +7977,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "iitv",
@@ -8021,7 +8002,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "nopremium",
@@ -8141,7 +8122,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "tb7",
@@ -8213,7 +8194,7 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   },
   {
     "id": "xt7",
@@ -8263,6 +8244,6 @@
     "migrationStatus": "BLOCKED_LEGAL",
     "jellyfinTarget": "None",
     "tests": "N/A",
-    "reason": "None directly; user may supply authorized streams via CustomFeedSourceProvider or LocalLibrarySourceProvider."
+    "reason": "Third-party streaming/link scraper without public authorized API; lawful alternative: user-configured Custom JSON/M3U feed or local library."
   }
 ]

@@ -1,18 +1,16 @@
 {
-  "generatedAtUtc": "2026-12-27T11:53:07.152554+00:00",
+  "generatedAtUtc": "2026-12-28T08:37:09.515853+00:00",
   "generator": "scripts/build_canonical_inventory.py",
-  "rawOriginalPythonFilesScanned": 428,
-  "totalUniqueCanonicalEntries": 420,
+  "rawOriginalPythonFilesScanned": 427,
+  "totalUniqueCanonicalEntries": 419,
   "statusCounts": {
-    "BLOCKED_LEGAL": 257,
-    "BLOCKED_TECHNICAL": 19,
-    "DUPLICATE_ALIAS": 49,
-    "MIGRATED_AND_TESTED": 39,
-    "NEEDS_AUTHENTICATION": 21,
-    "NEEDS_USER_CONFIGURATION": 7,
-    "OBSOLETE": 21,
-    "PARTIALLY_MIGRATED": 3,
-    "UNAVAILABLE_EXTERNAL_SERVICE": 4
+    "BLOCKED_LEGAL": 320,
+    "BLOCKED_TECHNICAL": 21,
+    "MIGRATED_AND_TESTED": 33,
+    "NEEDS_AUTHENTICATION": 17,
+    "NEEDS_USER_CONFIGURATION": 4,
+    "PARTIALLY_MIGRATED": 2,
+    "UNAVAILABLE_EXTERNAL_SERVICE": 22
   },
   "categoryCounts": {
     "demo-provider": 1,
@@ -20,7 +18,7 @@
     "indexer-legacy-2017": 2,
     "mrknow-host": 24,
     "new-legal-provider": 1,
-    "ptw-library": 58,
+    "ptw-library": 57,
     "resolver-fanfilm-2017": 89,
     "resolver-urlresolver9": 161,
     "resolver-urlresolver9-disabled": 2,
@@ -43,8 +41,5 @@
     "original-fanfilm/filmkodi/plugin.video.mrknow/host",
     "original-fanfilm/filmkodi/script.mrknow.urlresolver/lib/urlresolver9/plugins",
     "original-fanfilm/filmkodi/script.mrknow.urlresolver/lib/urlresolver9/plugins/disabled"
-  ],
-  "secondPassAuditApplied": true,
-  "version": "4.0.0.0",
-  "v4RefinementApplied": true
+  ]
 }
