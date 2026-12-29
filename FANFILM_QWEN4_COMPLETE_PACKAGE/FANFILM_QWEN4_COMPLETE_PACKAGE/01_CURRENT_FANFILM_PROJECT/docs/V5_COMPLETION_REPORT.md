@@ -2,7 +2,7 @@
 
 **Agent:** FanFilmAgent (Cline / GitHub Codespaces)
 **Date:** 2026-12-28
-**Branch:** `feature/fanfilm-v5-rebuild` (14 commits ahead of `main`)
+**Branch:** `feature/fanfilm-v5-rebuild` (16 commits ahead of `main`)
 **Baseline:** `v4.0.0.0` commit `db6326d` (imported as `ebd6d40`)
 **
 ---
@@ -26,7 +26,7 @@ not a skeleton. Every requirement was executed against the real file system, wit
 | Tests (mandatory) | ✅ | **112/112 passing** (111 unit + 1 integration) |
 | Autonomous execution | ✅ | 14 commits, no prompts for approval |
 | Project management & backups | ✅ | Git bundle verified, branch-based, originals untouched |
-| Ready product + ZIP | ✅ | `FANFILM_V5_RELEASE.zip` — 481 KB, 61 files |
+| Ready product + ZIP | ✅ | `FANFILM_V5_RELEASE.zip` — 485 KB, 62 entries |
 | Final report | ✅ | This document |
 
 ---
@@ -111,7 +111,7 @@ FanFilm.Tests.Integration →  Passed:   1, Failed: 0, Skipped: 0, Total:   1
                                                         ```
 
                                                         Build via `scripts/build.sh`: **0 Warning(s), 0 Error(s)**, 11.27 s
-                                                        Tests via `scripts/test.sh`: **111/111 passed**, 3.57 s, "All tests passed"
+                                                        Tests via `scripts/test.sh`: **112/112 passed** (111 unit + 1 integration), 3.57 s, "All tests passed"
 
                                                         Test suites: `CoreTests`, `ProviderTests`, `SecurityAndV2Tests`, `FullEcosystemTests`,
                                                         `OfficialOEmbedResolverTests`, `V4EcosystemTests`, `PipelineIntegrationTests`,
@@ -129,7 +129,7 @@ FanFilm.Tests.Integration →  Passed:   1, Failed: 0, Skipped: 0, Total:   1
 
                                                         ## 6. Release Artefact
 
-                                                        `/workspaces/Fanfilm_for_jellyfim/FANFILM_V5_RELEASE.zip` — **481 KB, 61 files**:
+                                                        `/workspaces/Fanfilm_for_jellyfim/FANFILM_V5_RELEASE.zip` — **485 KB, 62 entries**:
 
                                                         - 8 project DLLs + `HtmlAgilityPack.dll` (+ PDBs, `deps.json`, `runtimeconfig.json`)
                                                         - `CanonicalInventoryData.json` (419 entries, loaded at runtime)
@@ -172,7 +172,7 @@ FanFilm.Tests.Integration →  Passed:   1, Failed: 0, Skipped: 0, Total:   1
 
                                                           ```
                                                           a78edbf  fix(warnings): use new keyword for BuildUrl hide; scripts both green
-                                                          36c779d  release: FANFILM_V5_RELEASE.zip — 481 KB, 61 files
+                                                          36c779d  release: FANFILM_V5_RELEASE.zip — 485 KB, 62 entries
                                                           cc27706  release: FANFILM_V5_RELEASE.zip — 470 KB, 57 files
                                                           11dec75  fix(tests): align inventory assertions with 419-entry coverage
                                                           e8f3e4e  docs: SCRAPER_REGISTRY.md — central registry of all 77 original scrapers

@@ -1,0 +1,10 @@
+{
+  "plugin": "FanFilm for Jellyfin",
+  "version": "5.1.0",
+  "guid": "a4f7c912-8b3d-4e56-9a10-7c2e5f8d3b41",
+  "zip": "FanFilm.Jellyfin.Plugin-5.1.0.zip",
+  "zipSha256": "998df5a11154c12796b18480f18865f3617d643bbdbcb4a3c74d55230dddde82",
+  "tests": "117/117",
+  "build": "0 warnings, 0 errors (Release)",
+  "liveSmoke": "8/8 live endpoints (TVMaze, AniList, Internet Archive, catalog, registry, cache)"
+}

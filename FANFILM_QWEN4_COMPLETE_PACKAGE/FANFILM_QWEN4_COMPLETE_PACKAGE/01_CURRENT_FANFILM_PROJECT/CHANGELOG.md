@@ -1,5 +1,30 @@
 # Changelog
 
+## [5.1.0] - 2026-12-28
+### Fixed
+- **DI wiring gaps closed** (`PluginServiceRegistrator`): `IRemoteMetadataProvider<Movie, MovieInfo>` → `FanFilmMovieMetadataProvider`, `IRemoteMetadataProvider<Series, SeriesInfo>` → `FanFilmSeriesMetadataProvider`, `IRemoteImageProvider` → `FanFilmImageProvider`, and `IScheduledTask` → `CacheCleanupTask` are now registered (previously implemented but never registered — dead code at runtime).
+- **2 xUnit1031 warnings eliminated**: `AnimeZone_DisabledBySettings_ReturnsNoSources` and `ResolverEngine_DisabledSettings_ReportDisabled` converted to async — build is now **0 warnings, 0 errors**.
+- **`ILogger<T>` registration** added to the plugin DI path; verified by new tests.
+
+### Added
+- **`tests/Unit/PluginServiceRegistratorTests.cs`** (5 tests): proves the real DI container resolves all 8 source providers, both remote metadata providers, the image provider, the scheduled task, and the SSRF-guarded `HttpClient` factory.
+- **Version unification**: `Version`/`AssemblyVersion`/`FileVersion`/`InformationalVersion` = `5.1.0` across the plugin; `Status` and `Diagnostics` endpoints report `5.1.0` (were `4.0.0` / `2.0.0`).
+- **Live runtime smoke (network up)**: 8/8 — TVMaze search, AniList trending, Internet Archive browse, catalog categories, unified search, public-domain catalog, 8-provider registry, cache stats.
+- **V5.1 release artifact**: `03_PREVIOUS_RELEASES/v5.1/FanFilm.Jellyfin.Plugin-5.1.0.zip` + manifest (hash recorded in `docs/RELEASE_ARTIFACT_HASHES.txt`).
+
+### Changed
+- **Test project**: added `ProjectReference` to the plugin and `MediaBrowser.Controller`/`Model` runtime packages so DI tests exercise the real registration code.
+- **`filmkodi` submodule restored**: was an unreachable gitlink (`0162cde`, no `.gitmodules`, empty dir) — flattened to 1613 tracked files recovered from the verified source archive; `.gitmodules` documents upstream `mrknow/filmkodi`.
+- **`SHA256SUMS.txt` regenerated**: 2703 entries, all verified (self-reference excluded).
+
+### Tests
+- **117/117 passing** (116 unit incl. 5 DI-wiring tests + 1 integration), Release, net10.0.
+
+## [5.0.0] - 2026-12-28
+### Added
+- **V5 rebuild line** (`feature/fanfilm-v5-rebuild`): 111 unit tests + 1 integration test, full architecture audit, canonical inventory regeneration (419 entries), SSRF hardening, `.strm` export, favorites, search history, cache service, scheduled cleanup task, provider registry with 8 active sources.
+- **Audit report** (`AUDIT_REPORT.md`): 14/14 claims verified, verdict GREEN.
+
 ## [4.0.0.0] - 2026-12-27
 ### Added
 - **`ReleaseInfoParser`** (`FanFilm.Core`): lawful release/stream metadata parser extracted from `PTN/` / `source_utils.py` / `videoquality.py` (resolution, video/audio codecs, HDR/HDR10+/Dolby Vision incl. `.DV.`, Polish audio tags `PL Lektor`/`PL Dubbing`/`PL Napisy`, container, year, `SxxExx`). Wired live into `LocalLibrarySourceProvider`.

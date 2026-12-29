@@ -1,6 +1,9 @@
 using FanFilm.Catalog;
 using FanFilm.Configuration;
+using FanFilm.Core.Models;
 using FanFilm.Core.Services;
+using FanFilm.Jellyfin.Plugin.Providers;
+using FanFilm.Jellyfin.Plugin.Tasks;
 using FanFilm.Metadata;
 using FanFilm.Playback;
 using FanFilm.Providers;
@@ -8,7 +11,13 @@ using FanFilm.Providers.Resolvers;
 using FanFilm.Providers.Scrapers;
 using FanFilm.Search;
 using MediaBrowser.Controller;
+using MediaBrowser.Controller.Entities;
+using MediaBrowser.Controller.Entities.Movies;
+using MediaBrowser.Controller.Entities.TV;
 using MediaBrowser.Controller.Plugins;
+using MediaBrowser.Controller.Providers;
+using MediaBrowser.Model.Providers;
+using MediaBrowser.Model.Tasks;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace FanFilm.Jellyfin.Plugin;
@@ -91,5 +100,16 @@ public sealed class PluginServiceRegistrator : IPluginServiceRegistrator
 
         serviceCollection.AddSingleton<PlaybackService>();
         serviceCollection.AddSingleton<LibraryExportService>();
+
+        // --- Jellyfin native integration (FF-17 / FF-18) ---
+        // Remote metadata + image providers and the cache-cleanup scheduled task.
+        // Registered against their Jellyfin interfaces so Jellyfin's provider and
+        // task pipelines discover them; all logic is delegated to MetadataService
+        // and CacheService (no duplicated scraping logic).
+        serviceCollection.AddSingleton<IRemoteMetadataProvider<Movie, MovieInfo>, FanFilmMovieMetadataProvider>();
+        serviceCollection.AddSingleton<IRemoteMetadataProvider<Series, SeriesInfo>, FanFilmSeriesMetadataProvider>();
+        serviceCollection.AddSingleton<IRemoteImageProvider, FanFilmImageProvider>();
+        serviceCollection.AddSingleton<CacheCleanupTask>();
+        serviceCollection.AddSingleton<IScheduledTask>(sp => sp.GetRequiredService<CacheCleanupTask>());
     }
 }

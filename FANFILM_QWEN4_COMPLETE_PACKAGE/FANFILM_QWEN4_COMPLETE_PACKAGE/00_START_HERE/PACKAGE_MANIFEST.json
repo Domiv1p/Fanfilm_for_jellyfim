@@ -1,109 +1,109 @@
 {
-  "packageName": "FANFILM_QWEN4_COMPLETE_PACKAGE",
-  "projectVersion": "4.0.0.0",
-  "sourceBranch": "feature/fanfilm-complete-ecosystem-v4",
-  "sourceCommit": "db6326da0c49a8aab3612649bd2687f64fda0ace",
-  "sourceRepository": "/home/antigravity/FanFilm-for-Jellyfin",
-  "targetPlatform": "Jellyfin Server 12.4 (net10.0)",
-  "buildConfiguration": "Release",
-  "packagingDateUtc": "2026-12-27T12:04:00.519522+00:00",
-  "secretScanHits": 2,
-  "summaryCounts": {
-    "totalFilesBeforeIntegrityFiles": 2218,
-    "currentCSharpSourceFiles": 46,
-    "originalFanFilmFiles": 2038,
-    "markdownDocumentationFiles": 74
+ "packageName": "FANFILM_QWEN4_COMPLETE_PACKAGE",
+ "projectVersion": "5.1.0",
+ "sourceBranch": "feature/fanfilm-v5.1-cleanup",
+ "sourceCommit": "db6326da0c49a8aab3612649bd2687f64fda0ace",
+ "sourceRepository": "/home/antigravity/FanFilm-for-Jellyfin",
+ "targetPlatform": "Jellyfin Server 12.4 (net10.0)",
+ "buildConfiguration": "Release",
+ "packagingDateUtc": "2026-12-27T12:04:00.519522+00:00",
+ "secretScanHits": 2,
+ "summaryCounts": {
+  "totalFilesBeforeIntegrityFiles": 2218,
+  "currentCSharpSourceFiles": 46,
+  "originalFanFilmFiles": 2038,
+  "markdownDocumentationFiles": 74
+ },
+ "components": [
+  {
+   "relativePath": "00_START_HERE",
+   "description": "Qwen 4 onboarding README, manifest, status, and critical instructions",
+   "origin": "current-handoff",
+   "fileCount": 3,
+   "isComplete": true,
+   "containsGeneratedFiles": true,
+   "containsExecutableBinariesOrArchives": false
   },
-  "components": [
-    {
-      "relativePath": "00_START_HERE",
-      "description": "Qwen 4 onboarding README, manifest, status, and critical instructions",
-      "origin": "current-handoff",
-      "fileCount": 3,
-      "isComplete": true,
-      "containsGeneratedFiles": true,
-      "containsExecutableBinariesOrArchives": false
-    },
-    {
-      "relativePath": "01_CURRENT_FANFILM_PROJECT",
-      "description": "Complete editable FanFilm v4.0.0.0 .NET 10 solution, tests, scripts, docs, and Git bundle",
-      "origin": "current-implementation",
-      "fileCount": 111,
-      "isComplete": true,
-      "containsGeneratedFiles": false,
-      "containsExecutableBinariesOrArchives": false
-    },
-    {
-      "relativePath": "02_ORIGINAL_FANFILM_SOURCES/filmkodi",
-      "description": "Original mrknow/filmkodi repository (2017.04.05.1 baseline + mrknow hosts + urlresolver9) with Git history",
-      "origin": "original-source",
-      "fileCount": 1641,
-      "isComplete": true,
-      "containsGeneratedFiles": false,
-      "containsExecutableBinariesOrArchives": true
-    },
-    {
-      "relativePath": "02_ORIGINAL_FANFILM_SOURCES/repository.fanfilm",
-      "description": "Modern fanfilm/repository.fanfilm plugin.video.fanfilm-2023.13.01.0 + zips19 archives",
-      "origin": "original-source",
-      "fileCount": 290,
-      "isComplete": true,
-      "containsGeneratedFiles": false,
-      "containsExecutableBinariesOrArchives": true
-    },
-    {
-      "relativePath": "02_ORIGINAL_FANFILM_SOURCES/script.module.ptw",
-      "description": "Shared script.module.ptw-2023.13.01.0 Python 3 library (apis.py excluded for embedded obfuscated keys)",
-      "origin": "original-source",
-      "fileCount": 107,
-      "isComplete": false,
-      "containsGeneratedFiles": false,
-      "containsExecutableBinariesOrArchives": false
-    },
-    {
-      "relativePath": "03_PREVIOUS_RELEASES",
-      "description": "All 5 preserved releases: v1.0.0.0, v2.0.0.0, v3.0.0.0, v3.1.0.0, v4.0.0.0 (ZIPs, manifests, SHA-256)",
-      "origin": "release-archives",
-      "fileCount": 19,
-      "isComplete": true,
-      "containsGeneratedFiles": true,
-      "containsExecutableBinariesOrArchives": true
-    },
-    {
-      "relativePath": "04_MIGRATION_REPORTS",
-      "description": "Architecture, canonical 420-entry inventory, coverage JSON, 321-entry second-pass audit, known limitations",
-      "origin": "generated-and-audited-reports",
-      "fileCount": 26,
-      "isComplete": true,
-      "containsGeneratedFiles": true,
-      "containsExecutableBinariesOrArchives": false
-    },
-    {
-      "relativePath": "05_TESTING_ENVIRONMENT",
-      "description": "Docker Compose, Jellyfin install/compatibility guides, build/test scripts, test reports",
-      "origin": "testing-environment",
-      "fileCount": 16,
-      "isComplete": true,
-      "containsGeneratedFiles": false,
-      "containsExecutableBinariesOrArchives": false
-    },
-    {
-      "relativePath": "06_API_AND_CONFIGURATION",
-      "description": "REST API reference, safe placeholder config examples, curl verification examples",
-      "origin": "api-and-config",
-      "fileCount": 4,
-      "isComplete": true,
-      "containsGeneratedFiles": false,
-      "containsExecutableBinariesOrArchives": false
-    },
-    {
-      "relativePath": "07_PACKAGE_INTEGRITY",
-      "description": "SHA256SUMS.txt, FILE_INVENTORY.txt, EXCLUDED_FILES.md",
-      "origin": "integrity-metadata",
-      "fileCount": 2,
-      "isComplete": true,
-      "containsGeneratedFiles": true,
-      "containsExecutableBinariesOrArchives": false
-    }
-  ]
+  {
+   "relativePath": "01_CURRENT_FANFILM_PROJECT",
+   "description": "Complete editable FanFilm v4.0.0.0 .NET 10 solution, tests, scripts, docs, and Git bundle",
+   "origin": "current-implementation",
+   "fileCount": 111,
+   "isComplete": true,
+   "containsGeneratedFiles": false,
+   "containsExecutableBinariesOrArchives": false
+  },
+  {
+   "relativePath": "02_ORIGINAL_FANFILM_SOURCES/filmkodi",
+   "description": "Original mrknow/filmkodi repository (2017.04.05.1 baseline + mrknow hosts + urlresolver9) with Git history",
+   "origin": "original-source",
+   "fileCount": 1641,
+   "isComplete": true,
+   "containsGeneratedFiles": false,
+   "containsExecutableBinariesOrArchives": true
+  },
+  {
+   "relativePath": "02_ORIGINAL_FANFILM_SOURCES/repository.fanfilm",
+   "description": "Modern fanfilm/repository.fanfilm plugin.video.fanfilm-2023.13.01.0 + zips19 archives",
+   "origin": "original-source",
+   "fileCount": 290,
+   "isComplete": true,
+   "containsGeneratedFiles": false,
+   "containsExecutableBinariesOrArchives": true
+  },
+  {
+   "relativePath": "02_ORIGINAL_FANFILM_SOURCES/script.module.ptw",
+   "description": "Shared script.module.ptw-2023.13.01.0 Python 3 library (apis.py excluded for embedded obfuscated keys)",
+   "origin": "original-source",
+   "fileCount": 107,
+   "isComplete": false,
+   "containsGeneratedFiles": false,
+   "containsExecutableBinariesOrArchives": false
+  },
+  {
+   "relativePath": "03_PREVIOUS_RELEASES",
+   "description": "All 5 preserved releases: v1.0.0.0, v2.0.0.0, v3.0.0.0, v3.1.0.0, v4.0.0.0 (ZIPs, manifests, SHA-256)",
+   "origin": "release-archives",
+   "fileCount": 19,
+   "isComplete": true,
+   "containsGeneratedFiles": true,
+   "containsExecutableBinariesOrArchives": true
+  },
+  {
+   "relativePath": "04_MIGRATION_REPORTS",
+   "description": "Architecture, canonical 420-entry inventory, coverage JSON, 321-entry second-pass audit, known limitations",
+   "origin": "generated-and-audited-reports",
+   "fileCount": 26,
+   "isComplete": true,
+   "containsGeneratedFiles": true,
+   "containsExecutableBinariesOrArchives": false
+  },
+  {
+   "relativePath": "05_TESTING_ENVIRONMENT",
+   "description": "Docker Compose, Jellyfin install/compatibility guides, build/test scripts, test reports",
+   "origin": "testing-environment",
+   "fileCount": 16,
+   "isComplete": true,
+   "containsGeneratedFiles": false,
+   "containsExecutableBinariesOrArchives": false
+  },
+  {
+   "relativePath": "06_API_AND_CONFIGURATION",
+   "description": "REST API reference, safe placeholder config examples, curl verification examples",
+   "origin": "api-and-config",
+   "fileCount": 4,
+   "isComplete": true,
+   "containsGeneratedFiles": false,
+   "containsExecutableBinariesOrArchives": false
+  },
+  {
+   "relativePath": "07_PACKAGE_INTEGRITY",
+   "description": "SHA256SUMS.txt, FILE_INVENTORY.txt, EXCLUDED_FILES.md",
+   "origin": "integrity-metadata",
+   "fileCount": 2,
+   "isComplete": true,
+   "containsGeneratedFiles": true,
+   "containsExecutableBinariesOrArchives": false
+  }
+ ]
 }

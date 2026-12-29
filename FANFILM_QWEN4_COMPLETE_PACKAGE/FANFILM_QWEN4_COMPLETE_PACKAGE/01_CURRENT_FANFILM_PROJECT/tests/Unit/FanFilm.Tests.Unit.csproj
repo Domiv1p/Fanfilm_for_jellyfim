@@ -12,6 +12,8 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <PackageReference Include="Jellyfin.Controller" Version="12.4.0" />
+    <PackageReference Include="Jellyfin.Model" Version="12.4.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -26,6 +28,7 @@
     <ProjectReference Include="..\..\src\FanFilm.Search\FanFilm.Search.csproj" />
     <ProjectReference Include="..\..\src\FanFilm.Catalog\FanFilm.Catalog.csproj" />
     <ProjectReference Include="..\..\src\FanFilm.Playback\FanFilm.Playback.csproj" />
+    <ProjectReference Include="..\..\src\FanFilm.Jellyfin.Plugin\FanFilm.Jellyfin.Plugin.csproj" />
   </ItemGroup>
 
 </Project>
